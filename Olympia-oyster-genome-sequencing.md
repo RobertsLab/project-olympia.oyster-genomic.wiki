@@ -3,7 +3,7 @@
 #### Sequencing and draft genome assembly will be performed by Beijing Genomics Institute (BGI).
 ---
 ##### Sequencing Details
-[BGI Contract](https://github.com/RobertsLab/sub-olympia.oyster.genome.sequencing/blob/master/contract_BGI_Olurida_denovo_F15FTSUSAT0327.pdf)
+[BGI Contract](https://github.com/RobertsLab/project-olympia.oyster-genomic/blob/master/contract_BGI_Olurida_denovo_F15FTSUSAT0327.pdf)
 - Sequencing & Assembly
 - 100x coverage
 - HiSeq4000
@@ -35,11 +35,11 @@
 - 20151201
 
 ##### QC Report(s) and brief summaries:
-- [20151001_F15FTSUSAT0327_QC_Report.pdf](https://github.com/RobertsLab/sub-olympia.oyster.genome.sequencing/blob/master/20151001_F15FTSUSAT0327_QC_Report.pdf): DNA quality is fine. DNA quantity is sufficient for 300, 500, 800bp libraries. Need additional DNA for 2000, 5000, & 10,000bp libraries.
+- [20151001_F15FTSUSAT0327_QC_Report.pdf](https://github.com/RobertsLab/project-olympia.oyster-genomic/blob/master/20151001_F15FTSUSAT0327_QC_Report.pdf): DNA quality is fine. DNA quantity is sufficient for 300, 500, 800bp libraries. Need additional DNA for 2000, 5000, & 10,000bp libraries.
 
-- [20151019_F15FTSUSAT0327_QC_Report.pdf](https://github.com/RobertsLab/sub-olympia.oyster.genome.sequencing/blob/master/20151019_F15FTSUSAT0327_QC_Report.pdf): DNA quality is fine. Need additional DNA for 10,000bp library. Will begin library construction and sequencing on small libraries (300, 500, 800bp).
+- [20151019_F15FTSUSAT0327_QC_Report.pdf](https://github.com/RobertsLab/project-olympia.oyster-genomic/blob/master/20151019_F15FTSUSAT0327_QC_Report.pdf): DNA quality is fine. Need additional DNA for 10,000bp library. Will begin library construction and sequencing on small libraries (300, 500, 800bp).
 
-- [20151215_F15FTSUSAT0327_QC_Report.pdf](https://github.com/RobertsLab/sub-olympia.oyster.genome.sequencing/blob/master/20151215_F15FTSUSAT0327_QC_Report.pdf): DNA quality is OK. Cumulative quantity of DNA sent to BGI is sufficient to proceed with sequencing all library sizes.
+- [20151215_F15FTSUSAT0327_QC_Report.pdf](https://github.com/RobertsLab/project-olympia.oyster-genomic/blob/master/20151215_F15FTSUSAT0327_QC_Report.pdf): DNA quality is OK. Cumulative quantity of DNA sent to BGI is sufficient to proceed with sequencing all library sizes.
 
 ##### Data receipt date(s), format(s), description, and storage location:
 Received: 20160127
