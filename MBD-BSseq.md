@@ -5,7 +5,7 @@
 
 #### Sample collection and DNA preparations were performed by 
 
-#### Sequencing will be performed by GENEWIZ, Inc.
+#### Sequencing will be performed by ZymoResearch.
 ---
 ##### Sequencing Details
 
