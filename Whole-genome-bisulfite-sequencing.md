@@ -11,6 +11,8 @@
 ##### Notebook(s):
 - [Sam's Notebook](http://onsnetwork.org/kubu4/category/olympia-oyster-reciprocal-transplant/bs-seq-libraries-for-genewiz/)
 
+##### Discussions:   
+- [samples](https://github.com/sr320/LabDocs/issues/185#issuecomment-165827740)
 
 ##### Sample(s):
 - NF2_6
