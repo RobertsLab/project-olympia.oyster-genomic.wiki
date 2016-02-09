@@ -15,8 +15,8 @@
 - [samples](https://github.com/sr320/LabDocs/issues/185#issuecomment-165827740)
 
 ##### Sample(s):
-- ~~NF2_6~~ (_Lotterhos project - described elsewhere)
-- ~~NF_18~~ (_Lotterhos project - described elsewhere)
+- ~~NF2_6~~ (_Lotterhos project - described elsewhere_)
+- ~~NF_18~~ (_Lotterhos project - described elsewhere_)
 - 1NF11
 - 1NF15
 - 1NF16
