@@ -44,7 +44,7 @@ Same as above, but:
 
 2 = Oyster Bay outplants
 
-NF2_# (Oysters grown in Oyster Bay; [DNA provided by Katherine Silliman(http://onsnetwork.org/kubu4/2015/11/25/samples-received-oly-tissue-dna-from-katherine-silliman/))
+NF2_# (Oysters grown in Oyster Bay; [DNA provided by Katherine Silliman](http://onsnetwork.org/kubu4/2015/11/25/samples-received-oly-tissue-dna-from-katherine-silliman/))
 
 NF2 = Fidalgo Bay broodstock origination, family #2
 
