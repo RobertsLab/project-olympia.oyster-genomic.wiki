@@ -56,7 +56,7 @@ Same as above, but:
 - 50bp SE, single-index
 
 ##### Sample submission date(s):
-- 20151222
+- [20151222 - Bisulfite-treated, multiplexed library](http://onsnetwork.org/kubu4/2015/12/22/sample-submission-bs-seq-library-pool-to-genewiz/)
 
 ##### QC Report(s) and brief summaries:
 
