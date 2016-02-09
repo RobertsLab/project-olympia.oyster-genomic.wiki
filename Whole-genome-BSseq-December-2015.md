@@ -8,6 +8,13 @@
 ##### Discussions:   
 - [Sample Selection](https://github.com/sr320/LabDocs/issues/185#issuecomment-165827740)
 
+##### Sample collection date(s), sample tissue(s), storage method, storage location, personnel:
+
+##### DNA extraction date(s), tissue(s), method(s), and personnel:
+- [20151216, whole body, DNAzol, Sam](http://onsnetwork.org/kubu4/2015/12/16/dna-isolation-oly-gdna-for-bs-seq/)
+
+##### Library construction date(s) and personnel:
+
 ##### Sample(s):
 - ~~NF2_6~~ (_Lotterhos project - described elsewhere_)
 - ~~NF_18~~ (_Lotterhos project - described elsewhere_)
@@ -37,21 +44,12 @@ Same as above, but:
 
 2 = Oyster Bay outplants
 
-#### Sequencing will be performed by GENEWIZ, Inc.
----
-##### Sequencing Details
-- Multiplexed MethylSeq (Illumina) libraries
+--- 
+#### Sequencing Details
+##### Sequencing: GENEWIZ, Inc.
 - HiSeq2500
 - Single lane
 - 50bp SE, single-index
-
-##### Sample collection date(s), sample tissue(s), storage method, storage location, personnel:
-
-
-##### DNA extraction date(s), tissue(s), method(s), and personnel:
-- [20151216, whole body, DNAzol, Sam](http://onsnetwork.org/kubu4/2015/12/16/dna-isolation-oly-gdna-for-bs-seq/)
-
-##### Library construction date(s) and personnel:
 
 ##### Sample submission date(s):
 - 20151222
@@ -70,8 +68,8 @@ Files:
 
 | FILENAME                       | READS    | SAMPLE |
 |--------------------------------|----------|--------|
-| 11_GGCTAC_L001_R1_001.fastq.gz | 10933121 | NF2_6  |
-| 12_CTTGTA_L001_R1_001.fastq.gz | 10816647 | NF_18  |
+| ~~11_GGCTAC_L001_R1_001.fastq.gz~~ | ~~10933121~~ | ~~NF2_6~~ | (_Lotterhos project - described elsewhere_)
+| ~~12_CTTGTA_L001_R1_001.fastq.gz~~ | ~~10816647~~ | ~~NF_18~~  | (_Lotterhos project - described elsewhere_)
 | 1_ATCACG_L001_R1_001.fastq.gz  | 9402890  | 1NF11  |
 | 2_CGATGT_L001_R1_001.fastq.gz  | 11954873 | 1NF15  |
 | 3_TTAGGC_L001_R1_001.fastq.gz  | 11817358 | 1NF16  |
