@@ -3,9 +3,9 @@
 - Hood Canal (HC)
 - Oyster Bay (SS/South Sound)
 
-#### Sample collection and DNA preparations were performed by 
+##### Sample collection and DNA preparations were performed by 
 
-#### Sequencing: ZymoResearch.
+##### Sequencing: ZymoResearch.
 ---
 ##### Sequencing Details
 
