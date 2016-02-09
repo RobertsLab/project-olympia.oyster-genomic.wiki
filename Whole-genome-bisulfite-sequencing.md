@@ -30,19 +30,23 @@
 
 ###### Sample name explanations:
 
-2NF#
+1NF#
 
-2 = Oysters outplanted in Fidalgo Bay
+1 = Fidalgo Bay outplants
 
-NF = Broodstock originated in Fidalgo Bay
+NF = Fidalgo Bay broodstock origination
 
 \# = Sample number
 
-1NF#
+2NF#
 
-1 = Oysters outplanted in Oyster Bay
+Same as above, but:
 
-NF = Broodstock originated in Fidalgo Bay
+2 = Oyster Bay outplants
+
+NF2_# (Oysters grown in Oyster Bay; [DNA provided by Katherine Silliman(http://onsnetwork.org/kubu4/2015/11/25/samples-received-oly-tissue-dna-from-katherine-silliman/))
+
+NF2 = Fidalgo Bay broodstock origination, family #2
 
 \# = Sample number
 
