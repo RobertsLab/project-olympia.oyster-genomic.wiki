@@ -12,7 +12,7 @@
 
 
 ##### Sample collection date(s) and personnel:
-Summer 2015, Katherine Silliman.
+- Summer 2015, Katherine Silliman.
 
 ##### Sample(s):
 Presumably adult oyster samples (also referred to as F1s) that she used for spawning during Summmer 2015.
@@ -46,7 +46,7 @@ ss5_18
 
 ##### Sequencing: ZymoResearch.
 
-- Bisulfite conversion
+- Bisulfite conversion, multiplex library construction
 
 - Sequencing Platform: Illumina HiSeq2500
 
@@ -65,22 +65,22 @@ ss5_18
 
 ##### Data receipt date(s), format(s), description, and storage location:
 
-Received: 20160108
+- Received: 20160108
 
-Total Number of Files: 108
+- Total Number of Files: 108
 
-Format: FASTQ (Illumina HiSeq2500)
+- Format: FASTQ (Illumina HiSeq2500)
 
-Location: http://owl.fish.washington.edu/nightingales/O_lurida/20160203_mbdseq/
+- Location: http://owl.fish.washington.edu/nightingales/O_lurida/20160203_mbdseq/
 
 Files:
 
 Notes about files
 > The 18 samples listed above had previously been MBD-enriched and then sent to ZymoResearch for bisulfite conversion, multiplex library construction, and subsequent sequencing. The library (multiplex of all samples) was sequenced in a single lane, three times. Thus, we would expect 54 FASTQ files. However, ZymoResearch was dissatisfied with the QC of the initial sequencing run (completed on 20160129), so they re-ran the samples (completed on 20160202). This created two sets of data, resulting in a total of 108 FASTQ files.
 
-Filenames containing s1, s2, or s3 are from initial sequencing run.
+> Filenames containing s1, s2, or s3 are from initial sequencing run.
 
-Filenames containing s4, s5, or s6 are from second sequencing run.
+> Filenames containing s4, s5, or s6 are from second sequencing run.
 
 | FILENAME                 | READS    | SAMPLE  |
 |--------------------------|----------|---------|
