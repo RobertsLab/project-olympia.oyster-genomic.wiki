@@ -51,6 +51,7 @@ NF = Broodstock originated in Fidalgo Bay
 ##### Sample collection date(s) and personnel:
 
 ##### DNA extraction date(s), tissue(s), method(s), and personnel:
+- [20151216, ??, DNAzol, Sam](http://onsnetwork.org/kubu4/2015/12/16/dna-isolation-oly-gdna-for-bs-seq/)
 
 
 ##### Sample submission date(s):
