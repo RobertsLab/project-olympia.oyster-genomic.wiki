@@ -3,47 +3,50 @@
 - Hood Canal (HC)
 - Oyster Bay (SS/South Sound)
 
-##### Sample collection and DNA preparations were performed by 
-
-##### Sequencing: ZymoResearch.
 ---
-##### Sequencing Details
-
 ##### Notebook(s):
+- [Sam's Notebook](http://onsnetwork.org/kubu4/category/olympia-oyster-reciprocal-transplant/mbd-enrichment-for-sequencing-at-zymoresearch/)
 
+##### Sample collection and DNA preparations:
+- Katherine Silliman.
 
-##### Sample(s): 
-
-These DNA samples were provided by Katherine Silliman and are presumably adult oyster samples (also referred to as F1s) that she used for spawning during Summmer 2016.
-
-```
-E1_hc1_2B
-E1_hc1_4B
-E1_hc2_15B
-E1_hc2_17
-E1_hc3_1
-E1_hc3_5
-E1_hc3_7
-E1_hc3_10
-E1_hc3_11
-E1_ss2_9B
-E1_ss2_14B
-E1_ss2_18B
-E1_ss3_3B
-E1_ss3_14B
-E1_ss3_15B
-E1_ss3_16B
-E1_ss3_20
-E1_ss5_18
-```
 
 ##### Sample collection date(s) and personnel:
+Summer 2015, Katherine Silliman.
 
-##### DNA extraction date(s), tissue(s), method(s), and personnel:
+##### Sample(s):
+Presumably adult oyster samples (also referred to as F1s) that she used for spawning during Summmer 2015..
+```
+hc1_2B
+hc1_4B
+hc2_15B
+hc2_17
+hc3_1
+hc3_5
+hc3_7
+hc3_10
+hc3_11
+ss2_9B
+ss2_14B
+ss2_18B
+ss3_3B
+ss3_14B
+ss3_15B
+ss3_16B
+ss3_20
+ss5_18
+```
 
+##### DNA prepartion date(s), tissue(s), method(s), and/or personnel:
+- [20151119, DNA sonication, Sam](http://onsnetwork.org/kubu4/2015/11/19/dna-sonication-oly-gdna-for-mbd/)
+- [20151122, MBD enrichment, MethylMiner Kit, Sam](http://onsnetwork.org/kubu4/2015/11/21/mbd-enrichment-sonicated-olympia-oyster-gdna/)
+
+#### Sequencing Details
+
+##### Sequencing: ZymoResearch.
 
 ##### Sample submission date(s):
-
+- 20151208
 
 ##### QC Report(s) and brief summaries:
 
