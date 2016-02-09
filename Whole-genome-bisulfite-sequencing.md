@@ -23,7 +23,7 @@
 ##### Data receipt date(s), format(s), description, and storage location:
 Received: 20160108
 
-Format: FASTQ (Illumina HiSeq2500)
+Format: 50bp SE, single index, FASTQ (Illumina HiSeq2500)
 
 Location: http://owl.fish.washington.edu/nightingales/O_lurida/
 
