@@ -16,8 +16,8 @@
 
 |        |
 |--------|
-| NF2_6  |
-| NF_18  |
+| 2NF6  |
+| 1NF18  |
 | 1NF11  |
 | 1NF15  |
 | 1NF16  |
@@ -72,8 +72,8 @@ Files:
 
 | FILENAME                       | READS    | SAMPLE |
 |--------------------------------|----------|--------|
-| 11_GGCTAC_L001_R1_001.fastq.gz | 10933121 | NF2_6  |
-| 12_CTTGTA_L001_R1_001.fastq.gz | 10816647 | NF_18  |
+| 11_GGCTAC_L001_R1_001.fastq.gz | 10933121 | 2NF6  |
+| 12_CTTGTA_L001_R1_001.fastq.gz | 10816647 | 1NF18  |
 | 1_ATCACG_L001_R1_001.fastq.gz  | 9402890  | 1NF11  |
 | 2_CGATGT_L001_R1_001.fastq.gz  | 11954873 | 1NF15  |
 | 3_TTAGGC_L001_R1_001.fastq.gz  | 11817358 | 1NF16  |
