@@ -55,6 +55,7 @@ NF2 = Fidalgo Bay broodstock origination, family #2
 ##### DNA extraction date(s), tissue(s), method(s), and personnel:
 - [20151216, whole body, DNAzol, Sam](http://onsnetwork.org/kubu4/2015/12/16/dna-isolation-oly-gdna-for-bs-seq/)
 
+##### Library construction date(s) and personnel:
 
 ##### Sample submission date(s):
 - 20151222
