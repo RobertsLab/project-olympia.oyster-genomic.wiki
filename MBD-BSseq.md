@@ -30,7 +30,7 @@ Received: 20160108
 
 Format: FASTQ (Illumina HiSeq2500)
 
-Location: http://owl.fish.washington.edu/nightingales/O_lurida/2bRAD_Dec2015
+Location: http://owl.fish.washington.edu/nightingales/O_lurida/20160203_mbdseq/
 
 Files:
 
