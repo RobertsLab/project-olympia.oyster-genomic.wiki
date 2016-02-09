@@ -1,13 +1,52 @@
-#### Sample collection and DNA preparations were performed by 
+#### Sample collection, DNA preparations and library construction were performed by members of [the Roberts Lab.]( http://robertslab.info)
 
 #### Sequencing will be performed by GENEWIZ, Inc.
 ---
 ##### Sequencing Details
+- Multiplexed MethylSeq (Illumina) libraries
+- HiSeq2500
+- Single lane
+- 50bp SE, single-index
 
 ##### Notebook(s):
+- [Sam's Notebook](http://onsnetwork.org/kubu4/category/olympia-oyster-reciprocal-transplant/bs-seq-libraries-for-genewiz/)
 
 
-##### Sample(s): 
+##### Sample(s):
+
+|        |
+|--------|
+| NF2_6  |
+| NF_18  |
+| 1NF11  |
+| 1NF15  |
+| 1NF16  |
+| 1NF17  |
+| 2NF5   |
+| 2NF6   |
+| 2NF7   |
+| 2NF8   |
+
+
+###### Sample name explanations:
+
+2NF#
+
+2 = Oysters outplanted in Fidalgo Bay
+
+NF = Broodstock originated in Fidalgo Bay
+
+\# = Sample number
+
+1NF#
+
+1 = Oysters outplanted in Oyster Bay
+
+NF = Broodstock originated in Fidalgo Bay
+
+\# = Sample number
+
+
 
 ##### Sample collection date(s) and personnel:
 
@@ -15,7 +54,7 @@
 
 
 ##### Sample submission date(s):
-
+- 20151222
 
 ##### QC Report(s) and brief summaries:
 
