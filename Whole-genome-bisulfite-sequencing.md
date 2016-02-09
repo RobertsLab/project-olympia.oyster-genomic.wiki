@@ -15,8 +15,8 @@
 - [samples](https://github.com/sr320/LabDocs/issues/185#issuecomment-165827740)
 
 ##### Sample(s):
-- NF2_6
-- NF_18
+- ~~NF2_6~~ (_Lotterhos project - described elsewhere)
+- ~~NF_18~~ (_Lotterhos project - described elsewhere)
 - 1NF11
 - 1NF15
 - 1NF16
@@ -42,12 +42,6 @@ NF = Fidalgo Bay broodstock origination
 Same as above, but:
 
 2 = Oyster Bay outplants
-
-NF2_# (Oysters grown in Oyster Bay; [DNA provided by Katherine Silliman](http://onsnetwork.org/kubu4/2015/11/25/samples-received-oly-tissue-dna-from-katherine-silliman/))
-
-NF2 = Fidalgo Bay broodstock origination, family #2
-
-\# = Sample number
 
 
 
