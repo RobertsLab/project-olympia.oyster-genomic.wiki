@@ -8,14 +8,14 @@
 - [Sam's Notebook](http://onsnetwork.org/kubu4/category/olympia-oyster-reciprocal-transplant/mbd-enrichment-for-sequencing-at-zymoresearch/)
 
 ##### Sample collection and DNA preparations:
-- Katherine Silliman.
+- Katherine Silliman
 
 
 ##### Sample collection date(s) and personnel:
 Summer 2015, Katherine Silliman.
 
 ##### Sample(s):
-Presumably adult oyster samples (also referred to as F1s) that she used for spawning during Summmer 2015..
+Presumably adult oyster samples (also referred to as F1s) that she used for spawning during Summmer 2015.
 ```
 hc1_2B
 hc1_4B
@@ -38,6 +38,7 @@ ss5_18
 ```
 
 ##### DNA prepartion date(s), tissue(s), method(s), and/or personnel:
+- Summer 2015, adductor muscle, Katherine Silliman
 - [20151119, DNA sonication, Sam](http://onsnetwork.org/kubu4/2015/11/19/dna-sonication-oly-gdna-for-mbd/)
 - [20151122, MBD enrichment, MethylMiner Kit, Sam](http://onsnetwork.org/kubu4/2015/11/21/mbd-enrichment-sonicated-olympia-oyster-gdna/)
 
@@ -45,14 +46,28 @@ ss5_18
 
 ##### Sequencing: ZymoResearch.
 
+- Bisulfite conversion
+
+- Sequencing Platform: Illumina HiSeq2500
+
+- Number of libraries: 1
+
+- Number of sequencing lanes: 3
+
+- Read Type/Length: 50bp single-end, single index
+
 ##### Sample submission date(s):
 - 20151208
 
 ##### QC Report(s) and brief summaries:
 
+- Zymo was disappointed with initial sequencing run; repeated sequencing.
 
 ##### Data receipt date(s), format(s), description, and storage location:
+
 Received: 20160108
+
+Total Number of Files: 108
 
 Format: FASTQ (Illumina HiSeq2500)
 
@@ -62,6 +77,10 @@ Files:
 
 Notes about files
 > The 18 samples listed above had previously been MBD-enriched and then sent to ZymoResearch for bisulfite conversion, multiplex library construction, and subsequent sequencing. The library (multiplex of all samples) was sequenced in a single lane, three times. Thus, we would expect 54 FASTQ files. However, ZymoResearch was dissatisfied with the QC of the initial sequencing run (completed on 20160129), so they re-ran the samples (completed on 20160202). This created two sets of data, resulting in a total of 108 FASTQ files.
+
+Filenames containing s1, s2, or s3 are from initial sequencing run.
+
+Filenames containing s4, s5, or s6 are from second sequencing run.
 
 | FILENAME                 | READS    | SAMPLE  |
 |--------------------------|----------|---------|
