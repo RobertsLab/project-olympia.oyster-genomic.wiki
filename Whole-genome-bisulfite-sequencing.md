@@ -13,19 +13,16 @@
 
 
 ##### Sample(s):
-
-|        |
-|--------|
-| NF2_6  |
-| NF_18  |
-| 1NF11  |
-| 1NF15  |
-| 1NF16  |
-| 1NF17  |
-| 2NF5   |
-| 2NF6   |
-| 2NF7   |
-| 2NF8   |
+- 2NF6
+- 1NF18
+- 1NF11
+- 1NF15
+- 1NF16
+- 1NF17
+- 2NF5
+- 2NF6
+- 2NF7
+- 2NF8
 
 
 ###### Sample name explanations:
