@@ -1,18 +1,12 @@
-#### Sample collection, DNA preparations and library construction were performed by members of [the Roberts Lab.]( http://robertslab.info)
-
-#### Sequencing will be performed by GENEWIZ, Inc.
----
-##### Sequencing Details
-- Multiplexed MethylSeq (Illumina) libraries
-- HiSeq2500
-- Single lane
-- 50bp SE, single-index
+### Progress of high-throughput sequencing, and analysis, of Olympia oyster (<em>Ostrea lurida</em>) bisulfite-treated DNA from Fidalgo Bay broodstock, grown out at two locations:
+- Fidalgo Bay (1NF)
+- Oyster Bay (2NF)
 
 ##### Notebook(s):
 - [Sam's Notebook](http://onsnetwork.org/kubu4/category/olympia-oyster-reciprocal-transplant/bs-seq-libraries-for-genewiz/)
 
 ##### Discussions:   
-- [samples](https://github.com/sr320/LabDocs/issues/185#issuecomment-165827740)
+- [Sample Selection](https://github.com/sr320/LabDocs/issues/185#issuecomment-165827740)
 
 ##### Sample(s):
 - ~~NF2_6~~ (_Lotterhos project - described elsewhere_)
@@ -43,7 +37,13 @@ Same as above, but:
 
 2 = Oyster Bay outplants
 
-
+#### Sequencing will be performed by GENEWIZ, Inc.
+---
+##### Sequencing Details
+- Multiplexed MethylSeq (Illumina) libraries
+- HiSeq2500
+- Single lane
+- 50bp SE, single-index
 
 ##### Sample collection date(s), sample tissue(s), storage method, storage location, personnel:
 
