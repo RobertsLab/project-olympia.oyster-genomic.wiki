@@ -1,4 +1,4 @@
-### Progress of high-throughput sequencing, and analysis, of Olympia oyster (<em>Ostrea lurida</em>) bisulfite-treated DNA from Fidalgo Bay broodstock, grown out at two locations:
+### Progress of high-throughput sequencing, and analysis, of Olympia oyster (<em>Ostrea lurida</em>) bisulfite-treated DNA from Fidalgo Bay broodstock offspring, grown out at two locations:
 - Fidalgo Bay (1NF)
 - Oyster Bay (2NF)
 
@@ -10,10 +10,6 @@
 
 ##### Sample collection date(s), sample tissue(s), storage method, storage location, personnel:
 
-##### DNA extraction date(s), tissue(s), method(s), and personnel:
-- [20151216, whole body, DNAzol, Sam](http://onsnetwork.org/kubu4/2015/12/16/dna-isolation-oly-gdna-for-bs-seq/)
-
-##### Library construction date(s) and personnel:
 
 ##### Sample(s):
 - ~~NF2_6~~ (_Lotterhos project - described elsewhere_)
@@ -43,6 +39,14 @@ NF = Fidalgo Bay broodstock origination
 Same as above, but:
 
 2 = Oyster Bay outplants
+
+##### DNA extraction date(s), tissue(s), method(s), and personnel:
+- [20151216, whole body, DNAzol, Sam](http://onsnetwork.org/kubu4/2015/12/16/dna-isolation-oly-gdna-for-bs-seq/)
+- [20151218, bisulfite conversion, EZ DNA Methylation-Gold Kit, Sam](http://onsnetwork.org/kubu4/2015/12/18/bisulfite-treatment-oly-reciprocal-transplant-dna-c-gigas-lotterhos-dna-for-bs-seq/)
+
+##### Library construction date(s) and personnel:
+- [20151221, Illumina library construction/multiplexing, TruSeq DNA Methylation Library Kit, Sam](http://onsnetwork.org/kubu4/2015/12/21/illumina-methylation-library-construction-olyc-gigas-bisulfite-treated-dna/)
+
 
 --- 
 #### Sequencing Details
