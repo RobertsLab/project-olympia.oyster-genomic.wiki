@@ -48,10 +48,12 @@ NF = Broodstock originated in Fidalgo Bay
 
 
 
-##### Sample collection date(s) and personnel:
+##### Sample collection date(s), sample tissue(s), storage method, storage location, personnel:
+- [20151030, whole body, RNAlater, -20C FTR209, Sam White/Mrunmayee Sheet](http://onsnetwork.org/kubu4/2015/10/30/oyster-sampling-oly-fidalgo-2sn-2hl-2nf-reciprocal-transplants-final-samplings/)
+
 
 ##### DNA extraction date(s), tissue(s), method(s), and personnel:
-- [20151216, ??, DNAzol, Sam](http://onsnetwork.org/kubu4/2015/12/16/dna-isolation-oly-gdna-for-bs-seq/)
+- [20151216, whole body, DNAzol, Sam](http://onsnetwork.org/kubu4/2015/12/16/dna-isolation-oly-gdna-for-bs-seq/)
 
 
 ##### Sample submission date(s):
