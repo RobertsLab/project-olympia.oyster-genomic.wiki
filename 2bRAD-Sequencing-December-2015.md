@@ -28,11 +28,6 @@
     - Oly RAD 23
     - Oly RAD 30
 
-
-
-###### Sample name explanations:
-
-
 ##### DNA extraction date(s), tissue(s), method(s), and personnel:
 - [20150915, whole body, E.Z.N.A. Mollusc Kit, Steven](http://onsnetwork.org/halfshell/2015/09/15/upon-improving-extractions/)
 - [20150916, whole body, E.Z.N.A Mollusc Kit, Steven](http://onsnetwork.org/halfshell/2015/09/16/running-the-numbers/)
@@ -49,8 +44,17 @@
 
 --- 
 #### Sequencing Details
-##### Sequencing: GENEWIZ, Inc.
+##### Sequencing:
+- 5 multiplexed, dual-index libraries
+    - KES_1
+    - KES_2
+    - KES_3
+    - KES_4
+    - SJW_Oly_2bRAD
 
+- GENEWIZ, Inc.
+    - 5 lanes
+    - 50bp SE, dual-index
 
 ##### Sample submission date(s):
 - [20151210](http://onsnetwork.org/kubu4/2015/12/10/sample-submission-2brad-libraries-for-genewiz/)
