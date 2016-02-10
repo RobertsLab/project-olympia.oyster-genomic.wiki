@@ -52,6 +52,8 @@
     - KES_4
     - SJW_Oly_2bRAD
 
+- Library barcodes: [White_BS1511196_R2_barcodes](https://docs.google.com/spreadsheets/d/1DYuIAcfF0ESYJeyMbqxl6QkQEpgyOZ3F98eMYMHEIzI/pubhtml)
+
 - GENEWIZ, Inc.
     - 5 lanes
     - 50bp SE, dual-index
