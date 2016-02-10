@@ -21,8 +21,12 @@
 
 
 ##### Library construction date(s) and personnel:
-
-
+- [20151028, AlfI digest, Sam's Samples, Sam](http://onsnetwork.org/kubu4/2015/10/28/restriction-digest-oly-gdna-for-rad-seq-walfi-3/)
+- [20151029, adaptor ligation, Sam's samples, Sam](http://onsnetwork.org/kubu4/2015/10/29/adaptor-ligation-oly-alfi-digested-gdna-for-rad-seq-3/)
+- [20151112, test-scale PCR, Sam's samples, Sam](http://onsnetwork.org/kubu4/2015/11/12/pcr-oly-rad-seq-test-scale-pcr-4/)
+- [20151113, prep-scale PCR, Sam's samples, Sam](http://onsnetwork.org/kubu4/2015/11/13/pcr-oly-rad-seq-prep-scale-pcr-2/)
+- [2015116, gel extraction, Sam's samples, Sam](http://onsnetwork.org/kubu4/2015/11/16/gel-extraction-oly-rad-seq-prep-scale-pcr/)
+- [20151117, library quantification](http://onsnetwork.org/kubu4/2015/11/17/qpcr-oly-rad-seq-library-quantification-2/)
 
 --- 
 #### Sequencing Details
