@@ -78,7 +78,7 @@ Location: http://owl.fish.washington.edu/nightingales/O_lurida/2bRAD_Dec2015
 Files:
  - Raw Illumina Output & FASTQ files (gzipped tarball): [20151224_2bRAD_genewiz.tar.gz]()
 
-- FASTQ files
+FASTQ files:
 
 | FILENAME                                      | READS    |
 |-----------------------------------------------|----------|
