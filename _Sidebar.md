@@ -8,7 +8,7 @@
 
 #### Genotype-by-sequencing
 
-* [GBS November 2015]()
+* [GBS November 2015](https://github.com/RobertsLab/project-olympia.oyster-genomic/wiki/Genotype-by-sequencing-November-2015)
 
 #### Methylation Assessment
 
