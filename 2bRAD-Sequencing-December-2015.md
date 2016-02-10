@@ -71,7 +71,7 @@ Received: 20151231
 
 Total number of files: 308
 
-Format: FASTQ
+Format: FASTQ and Raw Illumina output
 
 Location: http://owl.fish.washington.edu/nightingales/O_lurida/2bRAD_Dec2015
 
