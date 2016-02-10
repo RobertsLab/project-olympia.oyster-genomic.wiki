@@ -18,9 +18,12 @@
 
 
 ##### DNA extraction date(s), tissue(s), method(s), and personnel:
-
+- [20150915, whole body, E.Z.N.A. Mollusc Kit, Steven](http://onsnetwork.org/halfshell/2015/09/15/upon-improving-extractions/)
+- [20150916, whole body, E.Z.N.A Mollusc Kit, Steven](http://onsnetwork.org/halfshell/2015/09/16/running-the-numbers/)
+- [20150916, whole body, E.Z.N.A. Mollusc Kit, Sam](http://onsnetwork.org/kubu4/2015/09/16/dna-isolation-olympia-oyster-whole-body/)
 
 ##### Library construction date(s) and personnel:
+- []()
 - [20151028, AlfI digest, Sam's Samples, Sam](http://onsnetwork.org/kubu4/2015/10/28/restriction-digest-oly-gdna-for-rad-seq-walfi-3/)
 - [20151029, adaptor ligation, Sam's samples, Sam](http://onsnetwork.org/kubu4/2015/10/29/adaptor-ligation-oly-alfi-digested-gdna-for-rad-seq-3/)
 - [20151112, test-scale PCR, Sam's samples, Sam](http://onsnetwork.org/kubu4/2015/11/12/pcr-oly-rad-seq-test-scale-pcr-4/)
