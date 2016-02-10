@@ -6,6 +6,10 @@
 
 * [Genome sequencing September 2015](https://github.com/RobertsLab/project-olympia.oyster-genomic/wiki/Genome-sequencing-September-2015)
 
+#### Genotype-by-sequencing
+
+* [GBS November 2015]()
+
 #### Methylation Assessment
 
 * [MBD BSseq December 2015](https://github.com/RobertsLab/project-olympia.oyster-genomic/wiki/MBD-BSseq-December-2015)
