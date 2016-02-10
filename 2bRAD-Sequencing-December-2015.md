@@ -26,7 +26,7 @@
 - [20151112, test-scale PCR, Sam's samples, Sam](http://onsnetwork.org/kubu4/2015/11/12/pcr-oly-rad-seq-test-scale-pcr-4/)
 - [20151113, prep-scale PCR, Sam's samples, Sam](http://onsnetwork.org/kubu4/2015/11/13/pcr-oly-rad-seq-prep-scale-pcr-2/)
 - [2015116, gel extraction, Sam's samples, Sam](http://onsnetwork.org/kubu4/2015/11/16/gel-extraction-oly-rad-seq-prep-scale-pcr/)
-- [20151117, library quantification](http://onsnetwork.org/kubu4/2015/11/17/qpcr-oly-rad-seq-library-quantification-2/)
+- [20151117, library quantification, Sam's samples, Sam](http://onsnetwork.org/kubu4/2015/11/17/qpcr-oly-rad-seq-library-quantification-2/)
 
 --- 
 #### Sequencing Details
@@ -34,7 +34,7 @@
 
 
 ##### Sample submission date(s):
-
+- [20151210](http://onsnetwork.org/kubu4/2015/12/10/sample-submission-2brad-libraries-for-genewiz/)
 
 ##### QC Report(s) and brief summaries:
 
