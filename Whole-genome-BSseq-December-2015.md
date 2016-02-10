@@ -41,6 +41,7 @@ Same as above, but:
 2 = Oyster Bay outplants
 
 ##### DNA extraction date(s), tissue(s), method(s), and personnel:
+- [20151023, adductor muscle, Katherine](https://marinegenes.com/2015/10/23/102315/)
 - [20151216, whole body, DNAzol, Sam](http://onsnetwork.org/kubu4/2015/12/16/dna-isolation-oly-gdna-for-bs-seq/)
 - [20151218, bisulfite conversion, EZ DNA Methylation-Gold Kit, Sam](http://onsnetwork.org/kubu4/2015/12/18/bisulfite-treatment-oly-reciprocal-transplant-dna-c-gigas-lotterhos-dna-for-bs-seq/)
 
