@@ -1,6 +1,7 @@
 ### Progress of high-throughput sequencing, and analysis, of Olympia oyster (<em>Ostrea lurida</em>)... 
 
 ##### Notebook(s):
+- [Sam's Notebook](http://onsnetwork.org/kubu4/category/olympia-oyster-reciprocal-transplant/2brad-library-tests-for-genewiz/)
 
 
 ##### Discussions:   
