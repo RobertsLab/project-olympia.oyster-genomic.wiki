@@ -55,6 +55,7 @@
 - Library barcodes: [White_BS1511196_R2_barcodes](https://docs.google.com/spreadsheets/d/1DYuIAcfF0ESYJeyMbqxl6QkQEpgyOZ3F98eMYMHEIzI/pubhtml)
 
 - GENEWIZ, Inc.
+    - HiSeq2500
     - 5 lanes
     - 50bp SE, dual-index
 
@@ -65,12 +66,13 @@
 
 
 ##### Data receipt date(s), format(s), description, and storage location:
-Received: 
+
+Received: 20151231
 
 Format: FASTQ
 
-Location: http://owl.fish.washington.edu/nightingales/O_lurida/
+Location: http://owl.fish.washington.edu/nightingales/O_lurida/2bRAD_Dec2015
 
 Files:
-
+ - Raw Illumina Output & FASTQ files (gzipped tarball): [20151224_2bRAD_genewiz.tar.gz]()
 
