@@ -1,4 +1,8 @@
-### Progress of high-throughput sequencing, and analysis, of Olympia oyster (<em>Ostrea lurida</em>)... 
+### Progress of high-throughput 2bRAD sequencing, and analysis, of Olympia oyster (<em>Ostrea lurida</em>).
+- Katherine Silliman:
+- Roberts Lab: Evaluating feasibility of using degraded input DNA for 2bRAD sequencing.
+
+---
 
 ##### Notebook(s):
 - [Sam's Notebook](http://onsnetwork.org/kubu4/category/olympia-oyster-reciprocal-transplant/2brad-library-tests-for-genewiz/)
@@ -8,6 +12,7 @@
 
 
 ##### Sample collection date(s), sample tissue(s), storage method, storage location, personnel:
+- [Roberts Lab <em>Ostrea lurida</em> master spreadsheet](https://docs.google.com/spreadsheets/d/1tPvult9e0vqd5sPOTlcQqLXTfIv987rivsQVZj8DGgE/edit?usp=sharing)
 
 
 ##### Sample(s):
