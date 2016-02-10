@@ -2,13 +2,14 @@
 
 * [2bRAD Sequencing December 2015](https://github.com/RobertsLab/project-olympia.oyster-genomic/wiki/2bRAD-Sequencing-December-2015)
 
+#### Genotype-by-sequencing
+
+* [GBS November 2015](https://github.com/RobertsLab/project-olympia.oyster-genomic/wiki/Genotype-by-sequencing-November-2015)
+
 #### Genome Sequencing
 
 * [Genome sequencing September 2015](https://github.com/RobertsLab/project-olympia.oyster-genomic/wiki/Genome-sequencing-September-2015)
 
-#### Genotype-by-sequencing
-
-* [GBS November 2015](https://github.com/RobertsLab/project-olympia.oyster-genomic/wiki/Genotype-by-sequencing-November-2015)
 
 #### Methylation Assessment
 
