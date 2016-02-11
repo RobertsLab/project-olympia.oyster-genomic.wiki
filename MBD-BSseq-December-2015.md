@@ -17,7 +17,7 @@
 ##### Sample(s):
 Presumably adult oyster samples (also referred to as F1s) that she used for spawning during Summmer 2015.
 
-| Sample  | Weight (grams in shell | Length (mm) |
+| Sample  | Weight (grams in shell)| Length (mm) |
 |---------|------------------------|-------------|
 | hc1_2B  | 2.2                    |             |
 | hc1_4B  | 1.9                    |             |
