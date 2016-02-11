@@ -17,24 +17,26 @@
 ##### Sample(s):
 Presumably adult oyster samples (also referred to as F1s) that she used for spawning during Summmer 2015.
 ```
-hc1_2B
-hc1_4B
-hc2_15B
-hc2_17
-hc3_1
-hc3_5
-hc3_7
-hc3_10
-hc3_11
-ss2_9B
-ss2_14B
-ss2_18B
-ss3_3B
-ss3_14B
-ss3_15B
-ss3_16B
-ss3_20
-ss5_18
+| Sample  | Weight (grams in shell | Length (mm) |
+|---------|------------------------|-------------|
+| hc1_2B  | 2.2                    |             |
+| hc1_4B  | 1.9                    |             |
+| hc2_15B | 2.2                    |             |
+| hc2_17  | 1.1                    |             |
+| hc3_1   | 2.2                    |             |
+| hc3_5   | 1.9                    |             |
+| hc3_7   | 1.4                    |             |
+| hc3_10  | 1.2                    |             |
+| hc3_11  | 2.1                    |             |
+| ss2_9B  | 1.5                    | 17.2        |
+| ss2_14B | 2.2                    | 21.02       |
+| ss2_18B | 5.3                    | 35.76       |
+| ss3_3B  | 2.1                    | 22.71       |
+| ss3_14B | 2.4                    | 24.71       |  
+| ss3_15B | 2.6                    | 26.78       |
+| ss3_16B | 4.2                    | 39.57       |
+| ss3_20  | 2.3                    | 26.96       |
+| ss5_18  | 5.4                    | 27.34       |
 ```
 
 ##### DNA preparation date(s), tissue(s), method(s), and/or personnel:
