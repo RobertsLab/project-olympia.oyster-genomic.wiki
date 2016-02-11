@@ -16,7 +16,7 @@
 
 ##### Sample(s):
 Presumably adult oyster samples (also referred to as F1s) that she used for spawning during Summmer 2015.
-```
+
 | Sample  | Weight (grams in shell | Length (mm) |
 |---------|------------------------|-------------|
 | hc1_2B  | 2.2                    |             |
@@ -37,7 +37,7 @@ Presumably adult oyster samples (also referred to as F1s) that she used for spaw
 | ss3_16B | 4.2                    | 39.57       |
 | ss3_20  | 2.3                    | 26.96       |
 | ss5_18  | 5.4                    | 27.34       |
-```
+
 
 ##### DNA preparation date(s), tissue(s), method(s), and/or personnel:
 - Dissection, adductor muscle, Katherine Silliman
