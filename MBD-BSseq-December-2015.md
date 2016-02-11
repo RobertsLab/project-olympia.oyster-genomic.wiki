@@ -37,8 +37,9 @@ ss3_20
 ss5_18
 ```
 
-##### DNA prepartion date(s), tissue(s), method(s), and/or personnel:
-- Summer 2015, adductor muscle, Katherine Silliman
+##### DNA preparation date(s), tissue(s), method(s), and/or personnel:
+- Dissection, adductor muscle, Katherine Silliman
+- [20151030](http://wp.me/p4PESb-6H),[20151029](https://marinegenes.com/2015/10/29/102915/),[20151026](https://marinegenes.com/2015/10/26/monday-102615/),[20151027](https://marinegenes.com/2015/10/27/tuesday-102715/), DNA extractions using Omega E.Z.N.A. Mollusc DNA Kit, Katherine Silliman
 - [20151119, DNA sonication, Sam](http://onsnetwork.org/kubu4/2015/11/19/dna-sonication-oly-gdna-for-mbd/)
 - [20151122, MBD enrichment, MethylMiner Kit, Sam](http://onsnetwork.org/kubu4/2015/11/21/mbd-enrichment-sonicated-olympia-oyster-gdna/)
 
@@ -194,6 +195,5 @@ Notes about files
 | zr1394_9_s6_R1.fastq.gz  | 26004238 | hc3_11  |
 
 ---
-
 
 
