@@ -22,7 +22,7 @@ Presumably adult oyster samples (also referred to as F1s) that she used for spaw
 | hc1_2B  | 2.2                    |             | 1521
 | hc1_4B  | 1.9                    |             | 2294290
 | hc2_15B | 2.2                    |             | 2498
-| hc2_17  | 1.1                    |             | 1816827
+| hc2_17  | 1.1                    |             | (seq 4x)best = 2964986
 | hc3_1   | 2.2                    |             | 1863108
 | hc3_5   | 1.9                    |             | 1915
 | hc3_7   | 1.4                    |             | 2438612
@@ -34,9 +34,9 @@ Presumably adult oyster samples (also referred to as F1s) that she used for spaw
 | ss3_3B  | 2.1                    | 22.71       | 2076769
 | ss3_14B | 2.4                    | 24.71       | 2661152
 | ss3_15B | 2.6                    | 26.78       | 2816364
-| ss3_16B | 4.2                    | 39.57       | 2047352
+| ss3_16B | 4.2                    | 39.57       | 2070520
 | ss3_20  | 2.3                    | 26.96       | 1656456
-| ss5_18  | 5.4                    | 27.34       |
+| ss5_18  | 5.4                    | 27.34       | 2358172
 
 
 ##### DNA preparation date(s), tissue(s), method(s), and/or personnel:
