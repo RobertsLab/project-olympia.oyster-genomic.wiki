@@ -1,0 +1,273 @@
+###Progress of high-throughput sequencing and analysis of Olympia oyster (*Ostrea lurida*), 2bRAD DNA from three adult populations grown out in Clam Bay (Manchester)  
+
+* Hood Canal (HC)
+* Oyster Bay (SS/South Sound)
+* Fidalgo Bay (NF)
+
+---
+##### Notebook(s):
+- [Katherine's Notebook](http://marinegenes.com/category/lab-notebook/)
+- [Sam's Notebook](http://onsnetwork.org/kubu4/)
+
+##### Sample collection and DNA preparations:
+- Katherine Silliman
+
+
+##### Sample collection date(s) and personnel:
+- Summer 2015, Katherine Silliman.
+
+##### Library preparation:  
+- Fall 2015, most by Katherine Silliman. See [lab notebook](http://marinegenes.com/category/lab-notebook/) and search 2b-rad.
+- Fall 2015, [Sam White](http://onsnetwork.org/kubu4/category/olympia-oyster-reciprocal-transplant/2brad-library-tests-for-genewiz/).
+
+##### Sample(s):
+Adult oyster samples (also referred to as F1s) that were used for spawning during Summer 2015.These were outplanted in Clam Bay...
+Samples are found [at the Google Sheet](https://docs.google.com/spreadsheets/d/1qrKW9QdtMMrSDHVRHzigEixuh7S8l10ZDySN5R5ZkPM/edit?usp=sharing) on the Master List sheet with information on collecton/dissection date, DNA extraction date, storage method, ng/uL of DNA, date of gel to check DNA quality, quality of DNA (ranked 1-5), wet weight, and shell width. Samples with "Size" and "Est #" are larvae samples taken from common garden experiment in Summer 2015.
+
+##### DNA preparation date(s), tissue(s), method(s), and/or personnel:
+- Dissections: [SS1, SS2, SS3, SS4, SS5, NF4, NF1, & NF2 on 20150813 and 20150814](https://marinegenes.com/2015/08/14/wednesday-81215-friday-81415/); [NF3, NF5, HC1, HC2, HC3, HC4, HC5 on 20150816-18](https://marinegenes.com/2015/08/18/sunday-81615-tuesday-81815/); adductor muscle; Katherine Silliman
+- DNA extractions using Omega E.Z.N.A. Mollusc DNA Kit; Katherine Silliman (see dates on Google Sheet).
+- 2bRAD library preparation following [Eli Meyer's (OSU) protocol](http://people.oregonstate.edu/~meyere/docs/2bRAD_11Aug2015.pdf); Katherine Silliman
+
+#### Sequencing Details
+
+##### Sequencing: Genewiz
+
+- Sequencing Platform: Illumina HiSeq...
+
+- Number of libraries: 4
+
+- Number of sequencing lanes: 5
+
+- Read Type/Length: 50bp single-end, dual index
+
+##### Sample submission date(s):
+- 20151203, Library 1, 2, 3
+- 20151210, Library 4
+
+##### QC Report(s) and brief summaries:
+
+- 
+
+##### Data receipt date(s), format(s), description, and storage location:
+
+- Received: 
+
+- Total Number of Files: 308
+
+- Total Number of Reads: 588,396,334
+
+- Format: FASTQ 
+
+- Location: http://owl.fish.washington.edu/nightingales/O_lurida/2bRAD_Dec2015/
+
+Files:
+
+Notes about files
+> Genewiz did the demultiplexing based on this [barcode-sample sheet](https://docs.google.com/spreadsheets/d/1DJP4zpF3OcISOAQ-MM8bW85WcJqdB5EvcExs2wGvzcg/edit?usp=sharing). Some of the sample names were incorrect, however, and were corrected in subsequent analysis files (will likely be updated in raw files too?). There should also be 5 "undetermined_indices.fastq" files for each lane of sequencing with reads that did not match one of the indices. - currently only 2, likely do to unoriginal file names between flowcells.
+
+Reads Per File:
+
+| FILENAME                                      | READS    |
+|-----------------------------------------------|----------|
+| HC1-10_ACAGTG-ATGCAT_L001_R1_001.fastq.gz     | 1853604  |
+| HC1-11_CTTGTA-ATGCAT_L002_R1_001.fastq.gz     | 2685751  |
+| HC1-12_TAGCTT-GACGT_L002_R1_001.fastq.gz      | 1817265  |
+| HC1-13_GCCAAT-CGTACG_L002_R1_001.fastq.gz     | 4101311  |
+| HC1-14_GGCTAC-CGCTATG_L002_R1_001.fastq.gz    | 2473     |
+| HC1-15_CGATGT-CGTACG_L002_R1_001.fastq.gz     | 2960842  |
+| HC1-17_ACAGTG-ATGCAT_L002_R1_001.fastq.gz     | 5769741  |
+| HC1-18_ACAGTG-CGTACG_L002_R1_001.fastq.gz     | 2881295  |
+| HC1-19_GCCAAT-CGTACG_L001_R1_001.fastq.gz     | 3055296  |
+| HC1-1_TTAGGC-TCATG_L001_R1_001.fastq.gz       | 1914464  |
+| HC1-2_CAGATC-CGCTATG_L001_R1_001.fastq.gz     | 1521     |
+| HC1-3_TGACCA-TCAGCAC_L001_R1_001.fastq.gz     | 2257529  |
+| HC1-4_GGCTAC-TCATG_L001_R1_001.fastq.gz       | 2294290  |
+| HC1-9_GGCTAC-GACGT_L001_R1_001.fastq.gz       | 2973594  |
+| HC2-10_CTTGTA-GACGT_L002_R1_001.fastq.gz      | 2869998  |
+| HC2-11_TAGCTT-CGCTATG_L002_R1_001.fastq.gz    | 1807     |
+| HC2-12_ACTTGA-ATGCAT_L001_R1_001.fastq.gz     | 4425665  |
+| HC2-13_ATCACG-GATCTCT_L001_R1_001.fastq.gz    | 3081940  |
+| HC2-14_GATCAG-ATGCAT_L001_R1_001.fastq.gz     | 2974985  |
+| HC2-15_CGATGT-CGCTATG_L001_R1_001.fastq.gz    | 2498     |
+| HC2-16_CTTGTA-CGTACG_L001_R1_001.fastq.gz     | 3032101  |
+| HC2-17A_GCCAAT-CGTACG_L001_R1_001.fastq.gz    | 2065139  |
+| HC2-17B_TTAGGC-ATGAGCAC_L002_R1_001.fastq.gz  | 2964986  |
+| HC2-17C_CAGATC-CGCTATG_L001_R1_001.fastq.gz   | 3379     |
+| HC2-17D_CAGATC-CGCTATG_L001_R1_001.fastq.gz   | 129      |
+| HC2-18_ATCACG-GACGT_L001_R1_001.fastq.gz      | 2484661  |
+| HC2-19_TAGCTT-ATGCAT_L001_R1_001.fastq.gz     | 6279322  |
+| HC2-1_ATCACG-CGTACG_L002_R1_001.fastq.gz      | 2791198  |
+| HC2-20_ACAGTG-GACGT_L001_R1_001.fastq.gz      | 2378462  |
+| HC2-2_GATCAG-CGTACG_L002_R1_001.fastq.gz      | 3343053  |
+| HC2-3_TGACCA-CGTACG_L002_R1_001.fastq.gz      | 2054031  |
+| HC2-4_GGCTAC-TCAGCAC_L002_R1_001.fastq.gz     | 3014825  |
+| HC2-5_GATCAG-CGCTATG_L002_R1_001.fastq.gz     | 64       |
+| HC2-6_CAGATC-CGCTATG_L002_R1_001.fastq.gz     | 3034     |
+| HC2-7_TTAGGC-TCATG_L002_R1_001.fastq.gz       | 5333407  |
+| HC2-8_GGCTAC-TCATG_L002_R1_001.fastq.gz       | 1091951  |
+| HC2-9_TGACCA-ATGCAT_L002_R1_001.fastq.gz      | 3256873  |
+| HC3-10_GGCTAC-ATGCAT_L001_R1_001.fastq.gz     | 4091281  |
+| HC3-11_TTAGGC-ATGAGCAC_L001_R1_001.fastq.gz   | 2901608  |
+| HC3-12_TAGCTT-CGTACG_L001_R1_001.fastq.gz     | 2529752  |
+| HC3-13_CGATGT-CGTACG_L001_R1_001.fastq.gz     | 2437221  |
+| HC3-14_TTAGGC-GACGT_L001_R1_001.fastq.gz      | 3103529  |
+| HC3-15_ATCACG-CGTACG_L001_R1_001.fastq.gz     | 31711    |
+| HC3-16_ATCACG-ATGAGCAC_L001_R1_001.fastq.gz   | 2423148  |
+| HC3-17_CAGATC-ATGAGCAC_L001_R1_001.fastq.gz   | 1816827  |
+| HC3-18_ACTTGA-CGTACG_L001_R1_001.fastq.gz     | 2496994  |
+| HC3-1_TTAGGC-ATGCAT_L001_R1_001.fastq.gz      | 1863108  |
+| HC3-2_GATCAG-CGTACG_L001_R1_001.fastq.gz      | 2391482  |
+| HC3-3_GATCAG-GATCTCT_L001_R1_001.fastq.gz     | 2517012  |
+| HC3-4_ATCACG-ATGCAT_L001_R1_001.fastq.gz      | 3820533  |
+| HC3-5_TAGCTT-CGCTATG_L001_R1_001.fastq.gz     | 1915     |
+| HC3-6_CGATGT-ATGAGCAC_L001_R1_001.fastq.gz    | 2344151  |
+| HC3-7_ACTTGA-TCAGCAC_L001_R1_001.fastq.gz     | 2438612  |
+| HC3-8_TAGCTT-TCATG_L001_R1_001.fastq.gz       | 2604877  |
+| HC3-9_ACAGTG-ATGAGCAC_L001_R1_001.fastq.gz    | 3572907  |
+| HC4-12A_CTTGTA-GATCTCT_L001_R1_001.fastq.gz   | 1830273  |
+| HC4-12w_GGCTAC-GACGT_L001_R1_001.fastq.gz     | 2549597  |
+| HC4-13A_GATCAG-TCAGCAC_L001_R1_001.fastq.gz   | 2432449  |
+| HC4-13w_CAGATC-GACGT_L001_R1_001.fastq.gz     | 2132608  |
+| HC4-14_ACTTGA-TCAGCAC_L001_R1_001.fastq.gz    | 2721426  |
+| HC4-15w_TTAGGC-TCAGCAC_L001_R1_001.fastq.gz   | 1989595  |
+| HC4-16_CTTGTA-ATGCAT_L001_R1_001.fastq.gz     | 2611212  |
+| HC4-17_ATCACG-CGCTATG_L001_R1_001.fastq.gz    | 3279     |
+| HC4-18_TGACCA-TCATG_L001_R1_001.fastq.gz      | 2347454  |
+| HC4-19_GCCAAT-CGCTATG_L001_R1_001.fastq.gz    | 2752     |
+| HC4-1A_ACAGTG-TCAGCAC_L002_R1_001.fastq.gz    | 5693725  |
+| HC4-1w_GATCAG-GACGT_L001_R1_001.fastq.gz      | 2550026  |
+| HC4-20_TAGCTT-ATGAGCAC_L001_R1_001.fastq.gz   | 2378891  |
+| HC4-2_TGACCA-GATCTCT_L002_R1_001.fastq.gz     | 4823283  |
+| HC4-3_ACTTGA-CGTACG_L002_R1_001.fastq.gz      | 7200858  |
+| HC4-4A_TGACCA-TCATG_L002_R1_001.fastq.gz      | 3166571  |
+| HC4-4B_CGATGT-TCATG_L002_R1_001.fastq.gz      | 2410343  |
+| HC4-5_ACAGTG-GATCTCT_L002_R1_001.fastq.gz     | 4644253  |
+| HC4-5w_ACAGTG-GACGT_L001_R1_001.fastq.gz      | 2883515  |
+| HC4-6_TGACCA-CGTACG_L001_R1_001.fastq.gz      | 3727402  |
+| HC4-9_CAGATC-GATCTCT_L001_R1_001.fastq.gz     | 2779744  |
+| HC5-10_TTAGGC-TCATG_L001_R1_001.fastq.gz      | 2152891  |
+| HC5-11_ACAGTG-GACGT_L001_R1_001.fastq.gz      | 3397537  |
+| HC5-12_ACAGTG-CGTACG_L001_R1_001.fastq.gz     | 3634398  |
+| HC5-13_CGATGT-GACGT_L001_R1_001.fastq.gz      | 4969598  |
+| HC5-14_ATCACG-TCAGCAC_L001_R1_001.fastq.gz    | 2895556  |
+| HC5-15_TAGCTT-CGTACG_L001_R1_001.fastq.gz     | 3177842  |
+| HC5-16_ACTTGA-ATGAGCAC_L001_R1_001.fastq.gz   | 3384474  |
+| HC5-1w_CTTGTA-TCAGCAC_L001_R1_001.fastq.gz    | 2840887  |
+| HC5-2_TGACCA-CGCTATG_L001_R1_001.fastq.gz     | 3713     |
+| HC5-3_TGACCA-CGCTATG_L001_R1_001.fastq.gz     | 1692     |
+| HC5-4_CAGATC-TCATG_L001_R1_001.fastq.gz       | 1540960  |
+| HC5-5_TAGCTT-ATGAGCAC_L001_R1_001.fastq.gz    | 2008378  |
+| HC5-6_CTTGTA-CGTACG_L001_R1_001.fastq.gz      | 1480148  |
+| HC5-7_TTAGGC-ATGCAT_L001_R1_001.fastq.gz      | 947549   |
+| HC5-8_TGACCA-CGTACG_L001_R1_001.fastq.gz      | 1994893  |
+| HC5-9_GCCAAT-CGCTATG_L001_R1_001.fastq.gz     | 3656     |
+| NF1-10_CTTGTA-TCAGCAC_L002_R1_001.fastq.gz    | 1911127  |
+| NF1-11_GCCAAT-GACGT_L002_R1_001.fastq.gz      | 2084135  |
+| NF1-12_ACTTGA-TCATG_L002_R1_001.fastq.gz      | 2308509  |
+| NF1-13_TAGCTT-TCAGCAC_L002_R1_001.fastq.gz    | 2097577  |
+| NF1-14A_ATCACG-ATGAGCAC_L002_R1_001.fastq.gz  | 2143528  |
+| NF1-14B_CAGATC-ATGCAT_L002_R1_001.fastq.gz    | 1893606  |
+| NF1-15_CAGATC-TCATG_L002_R1_001.fastq.gz      | 1972515  |
+| NF1-16_ACTTGA-GATCTCT_L002_R1_001.fastq.gz    | 2205429  |
+| NF1-17_GATCAG-ATGCAT_L002_R1_001.fastq.gz     | 2371190  |
+| NF1-18_TGACCA-ATGAGCAC_L002_R1_001.fastq.gz   | 2634415  |
+| NF1-19_GCCAAT-GATCTCT_L002_R1_001.fastq.gz    | 2188983  |
+| NF1-1_ATCACG-ATGCAT_L002_R1_001.fastq.gz      | 3166363  |
+| NF1-20_TTAGGC-CGTACG_L002_R1_001.fastq.gz     | 2684717  |
+| NF1-21_ACAGTG-CGCTATG_L001_R1_001.fastq.gz    | 4040     |
+| NF1-2_TGACCA-TCATG_L001_R1_001.fastq.gz       | 2051899  |
+| NF1-3_ACTTGA-CGTACG_L001_R1_001.fastq.gz      | 2409355  |
+| NF1-7_ACAGTG-ATGAGCAC_L001_R1_001.fastq.gz    | 24633    |
+| NF1-8_GATCAG-TCAGCAC_L001_R1_001.fastq.gz     | 2752073  |
+| NF1-9_ACTTGA-TCAGCAC_L002_R1_001.fastq.gz     | 2330588  |
+| NF2-10-SS_GGCTAC-CGCTATG_L001_R1_001.fastq.gz | 3534     |
+| NF2-11-SS_CTTGTA-GACGT_L001_R1_001.fastq.gz   | 2438411  |
+| NF2-12_GATCAG-ATGAGCAC_L001_R1_001.fastq.gz   | 2792896  |
+| NF2-13_TGACCA-GACGT_L001_R1_001.fastq.gz      | 3227234  |
+| NF2-15_GGCTAC-GACGT_L001_R1_001.fastq.gz      | 3740568  |
+| NF2-16_CGATGT-GACGT_L001_R1_001.fastq.gz      | 731015   |
+| NF2-17_GATCAG-ATGAGCAC_L001_R1_001.fastq.gz   | 2331745  |
+| NF2-18A_ACTTGA-GATCTCT_L001_R1_001.fastq.gz   | 638478   |
+| NF2-18B_GATCAG-GATCTCT_L001_R1_001.fastq.gz   | 6907     |
+| NF2-19_CTTGTA-GATCTCT_L001_R1_001.fastq.gz    | 3157759  |
+| NF2-1_TTAGGC-CGCTATG_L001_R1_001.fastq.gz     | 2994     |
+| NF2-20_ACAGTG-TCAGCAC_L001_R1_001.fastq.gz    | 6732678  |
+| NF2-2_TTAGGC-CGTACG_L001_R1_001.fastq.gz      | 2066364  |
+| NF2-3_GCCAAT-GACGT_L001_R1_001.fastq.gz       | 2125928  |
+| NF2-4_CTTGTA-TCAGCAC_L001_R1_001.fastq.gz     | 2201141  |
+| NF2-5_TAGCTT-GATCTCT_L001_R1_001.fastq.gz     | 2686421  |
+| NF2-6A_TGACCA-CGTACG_L001_R1_001.fastq.gz     | 2558720  |
+| NF2-6B_GATCAG-GACGT_L002_R1_001.fastq.gz      | 1249008  |
+| NF2-6C_GGCTAC-CGTACG_L001_R1_001.fastq.gz     | 2111714  |
+| NF2-6D_GGCTAC-CGTACG_L001_R1_001.fastq.gz     | 15067    |
+| NF2-9_CGATGT-ATGCAT_L001_R1_001.fastq.gz      | 1176093  |
+| NF3-10_CTTGTA-CGTACG_L002_R1_001.fastq.gz     | 2080732  |
+| NF3-11_CTTGTA-TCATG_L002_R1_001.fastq.gz      | 1997512  |
+| NF3-12_TGACCA-CGCTATG_L002_R1_001.fastq.gz    | 3910     |
+| NF3-13_CGATGT-ATGCAT_L002_R1_001.fastq.gz     | 188261   |
+| NF3-14_ACTTGA-CGCTATG_L002_R1_001.fastq.gz    | 1512     |
+| NF3-15_GATCAG-ATGCAT_L001_R1_001.fastq.gz     | 2096527  |
+| NF3-16_GCCAAT-ATGCAT_L001_R1_001.fastq.gz     | 1017362  |
+| NF3-17_CGATGT-CGTACG_L001_R1_001.fastq.gz     | 2781758  |
+| NF3-18_ACAGTG-ATGAGCAC_L001_R1_001.fastq.gz   | 2354087  |
+| NF3-19_GCCAAT-ATGAGCAC_L001_R1_001.fastq.gz   | 2055338  |
+| NF3-1_ACTTGA-GACGT_L001_R1_001.fastq.gz       | 2629046  |
+| NF3-20_ATCACG-CGTACG_L001_R1_001.fastq.gz     | 2418533  |
+| NF3-2_ACTTGA-CGCTATG_L001_R1_001.fastq.gz     | 3645     |
+| NF3-3_GATCAG-TCAGCAC_L001_R1_001.fastq.gz     | 4283161  |
+| NF3-4_GCCAAT-CGCTATG_L002_R1_001.fastq.gz     | 1711     |
+| NF3-5_CGATGT-GACGT_L002_R1_001.fastq.gz       | 1510251  |
+| NF3-6_TTAGGC-TCAGCAC_L002_R1_001.fastq.gz     | 1588782  |
+| NF3-7_TTAGGC-CGCTATG_L002_R1_001.fastq.gz     | 1645     |
+| NF3-8_GCCAAT-ATGAGCAC_L002_R1_001.fastq.gz    | 2372458  |
+| NF3-9_CAGATC-ATGAGCAC_L002_R1_001.fastq.gz    | 2126484  |
+| NF4-10_GATCAG-TCATG_L001_R1_001.fastq.gz      | 2205254  |
+| NF4-11_TAGCTT-GATCTCT_L001_R1_001.fastq.gz    | 1797926  |
+| NF4-12_GCCAAT-TCATG_L001_R1_001.fastq.gz      | 2558922  |
+| NF4-13_TAGCTT-TCAGCAC_L001_R1_001.fastq.gz    | 2276576  |
+| NF4-14_CAGATC-CGTACG_L001_R1_001.fastq.gz     | 3125206  |
+| NF4-15_TAGCTT-CGCTATG_L001_R1_001.fastq.gz    | 4442     |
+| NF4-16_TGACCA-ATGAGCAC_L001_R1_001.fastq.gz   | 2858050  |
+| NF4-17_CAGATC-ATGAGCAC_L001_R1_001.fastq.gz   | 2460588  |
+| NF4-18_CGATGT-CGCTATG_L001_R1_001.fastq.gz    | 3988     |
+| NF4-19_ACTTGA-GATCTCT_L001_R1_001.fastq.gz    | 5491230  |
+| NF4-1_CGATGT-TCAGCAC_L001_R1_001.fastq.gz     | 2667023  |
+| NF4-2_ATCACG-ATGCAT_L001_R1_001.fastq.gz      | 2443354  |
+| NF4-3_TTAGGC-GACGT_L001_R1_001.fastq.gz       | 2510359  |
+| NF4-4_CTTGTA-CGTACG_L001_R1_001.fastq.gz      | 2491696  |
+| NF4-5_ATCACG-TCAGCAC_L001_R1_001.fastq.gz     | 2451222  |
+| NF4-6_TTAGGC-TCATG_L001_R1_001.fastq.gz       | 2328241  |
+| NF4-7_ATCACG-ATGAGCAC_L001_R1_001.fastq.gz    | 2395884  |
+| NF4-8_ACTTGA-ATGCAT_L001_R1_001.fastq.gz      | 1915289  |
+| NF4-9_TGACCA-GATCTCT_L001_R1_001.fastq.gz     | 1319158  |
+| NF5-10_TGACCA-GACGT_L001_R1_001.fastq.gz      | 2461189  |
+| NF5-11_TAGCTT-GATCTCT_L001_R1_001.fastq.gz    | 2452815  |
+| NF5-12_GCCAAT-GATCTCT_L001_R1_001.fastq.gz    | 4021888  |
+| NF5-13_TAGCTT-GACGT_L001_R1_001.fastq.gz      | 2955623  |
+| NF5-14_TGACCA-ATGCAT_L001_R1_001.fastq.gz     | 3609143  |
+| NF5-15_CTTGTA-ATGAGCAC_L001_R1_001.fastq.gz   | 3309851  |
+| NF5-16_TTAGGC-CGCTATG_L001_R1_001.fastq.gz    | 2050     |
+| NF5-17_ATCACG-CGCTATG_L001_R1_001.fastq.gz    | 1344     |
+| NF5-18_CGATGT-CGTACG_L001_R1_001.fastq.gz     | 2671407  |
+| NF5-19_ACAGTG-ATGCAT_L001_R1_001.fastq.gz     | 3625550  |
+| NF5-1_CTTGTA-CGCTATG_L001_R1_001.fastq.gz     | 4925     |
+| NF5-3B_TAGCTT-TCAGCAC_L001_R1_001.fastq.gz    | 4080780  |
+| NF5-3_CGATGT-TCATG_L001_R1_001.fastq.gz       | 3199912  |
+| NF5-4_GATCAG-TCATG_L001_R1_001.fastq.gz       | 2466597  |
+| NF5-5_GGCTAC-TCAGCAC_L001_R1_001.fastq.gz     | 3055741  |
+| NF5-6_GCCAAT-GACGT_L001_R1_001.fastq.gz       | 2931830  |
+| NF5-7_CTTGTA-ATGCAT_L001_R1_001.fastq.gz      | 2135252  |
+| NF5-8_ACAGTG-GATCTCT_L001_R1_001.fastq.gz     | 3266170  |
+| NF5-9_ATCACG-ATGCAT_L001_R1_001.fastq.gz      | 3199458  |
+| Oly-RAD-02_CGTGAT-ATGCAT_L002_R1_001.fastq.gz | 2595     |
+| Oly-RAD-03_ACATCG-ATGCAT_L002_R1_001.fastq.gz | 14109    |
+| Oly-RAD-04_GCCTAA-ATGCAT_L002_R1_001.fastq.gz | 44911    |
+| Oly-RAD-06_TGGTCA-ATGCAT_L002_R1_001.fastq.gz | 23589    |
+| Oly-RAD-07_CACTGT-ATGCAT_L002_R1_001.fastq.gz | 25686    |
+| Oly-RAD-08_ATTGGC-ATGCAT_L002_R1_001.fastq.gz | 13987    |
+| Oly-RAD-14_GATCTG-ATGCAT_L002_R1_001.fastq.gz | 11437605 |
+| Oly-RAD-17_TCAAGT-ATGCAT_L002_R1_001.fastq.gz | 3719     |
+| Oly-RAD-23_CTGATC-ATGCAT_L002_R1_001.fastq.gz | 2560800  |
+| Oly-RAD-30_AAGCTA-ATGCAT_L002_R1_001.fastq.gz | 22644    |
+---		
