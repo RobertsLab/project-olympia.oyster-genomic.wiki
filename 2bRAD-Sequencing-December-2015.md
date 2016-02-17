@@ -1,12 +1,12 @@
 ### Progress of high-throughput 2bRAD sequencing, and analysis, of Olympia oyster (<em>Ostrea lurida</em>).
-- Katherine Silliman:
+- Katherine Silliman: 2bRAD sequencing of 280 individuals (17 technical replicates) from three adult populations grown out in Clam Bay (Manchester)  
 - Roberts Lab: Evaluating feasibility of using degraded input DNA for 2bRAD sequencing.
 
 ---
 
 ##### Notebook(s):
 - [Sam's Notebook](http://onsnetwork.org/kubu4/category/olympia-oyster-reciprocal-transplant/2brad-library-tests-for-genewiz/)
-
+- [Katherine's Notebook](http://marinegenes.com/category/lab-notebook/)
 
 ##### Discussions:   
 
@@ -27,11 +27,16 @@
     - Oly RAD 17
     - Oly RAD 23
     - Oly RAD 30
+- Katherine Silliman
+    - Samples are found [at the Google Sheet](https://docs.google.com/spreadsheets/d/1qrKW9QdtMMrSDHVRHzigEixuh7S8l10ZDySN5R5ZkPM/edit?usp=sharing) on the Master List sheet with information on collecton/dissection date, DNA extraction date, storage method, ng/uL of DNA, date of gel to check DNA quality, quality of DNA (ranked 1-5), wet weight, and shell width. Samples with "Size" and "Est #" are larvae samples taken from common garden experiment in Summer 2015.
 
 ##### DNA extraction date(s), tissue(s), method(s), and personnel:
 - [20150915, whole body, E.Z.N.A. Mollusc Kit, Steven](http://onsnetwork.org/halfshell/2015/09/15/upon-improving-extractions/)
 - [20150916, whole body, E.Z.N.A Mollusc Kit, Steven](http://onsnetwork.org/halfshell/2015/09/16/running-the-numbers/)
 - [20150916, whole body, E.Z.N.A. Mollusc Kit, Sam](http://onsnetwork.org/kubu4/2015/09/16/dna-isolation-olympia-oyster-whole-body/)
+- Katherine: dissections; [SS1, SS2, SS3, SS4, SS5, NF4, NF1, & NF2 on 20150813 and 20150814](https://marinegenes.com/2015/08/14/wednesday-81215-friday-81415/); [NF3, NF5, HC1, HC2, HC3, HC4, HC5 on 20150816-18](https://marinegenes.com/2015/08/18/sunday-81615-tuesday-81815/); adductor muscle
+- Katherine: DNA extractions using Omega E.Z.N.A. Mollusc DNA Kit; Katherine Silliman (see dates on Google Sheet).
+
 
 ##### Library construction date(s) and personnel:
 - [20150917, gDNA gel, Sam's samples, Sam](http://onsnetwork.org/kubu4/2015/09/17/agarose-gel-olympia-oyster-whole-body-gdna-integrity-check/)
@@ -61,6 +66,8 @@
 
 ##### Sample submission date(s):
 - [20151210](http://onsnetwork.org/kubu4/2015/12/10/sample-submission-2brad-libraries-for-genewiz/)
+- 20151203, KES_1, KES_2, KES_3
+- 20151210, KES_4
 
 ##### QC Report(s) and brief summaries:
 
@@ -76,16 +83,19 @@ Format: FASTQ and Raw Illumina output
 Location: http://owl.fish.washington.edu/nightingales/O_lurida/2bRAD_Dec2015
 
 Files:
- - Raw Illumina Output & FASTQ files (gzipped tarball): [20151224_2bRAD_genewiz.tar.gz]()
+> Raw Illumina Output & FASTQ files (gzipped tarball): [20151224_2bRAD_genewiz.tar.gz]()
+
+> Genewiz did the demultiplexing. Some of the sample names were incorrect, however, and were corrected in subsequent analysis files (will likely be updated in raw files too?). There should also be 5 "undetermined_indices.fastq" files for each lane of sequencing with reads that did not match one of the indices. 
+
 
 FASTQ files:
 
-| FILENAME                                      | READS    |
-|-----------------------------------------------|----------|
-| HC1-10_ACAGTG-ATGCAT_L001_R1_001.fastq.gz     | 1853604  |
-| HC1-11_CTTGTA-ATGCAT_L002_R1_001.fastq.gz     | 2685751  |
-| HC1-12_TAGCTT-GACGT_L002_R1_001.fastq.gz      | 1817265  |
-| HC1-13_GCCAAT-CGTACG_L002_R1_001.fastq.gz     | 4101311  |
+| FILENAME                                      | READS    | Library | Sample |
+|-----------------------------------------------|----------|---------|--------|
+| HC1-10_ACAGTG-ATGCAT_L001_R1_001.fastq.gz     | 1853604  |         | HC1-10
+| HC1-11_CTTGTA-ATGCAT_L002_R1_001.fastq.gz     | 2685751  |        | HC1-11
+| HC1-12_TAGCTT-GACGT_L002_R1_001.fastq.gz      | 1817265  | |         HC1-12 |
+| HC1-13_GCCAAT-CGTACG_L002_R1_001.fastq.gz     | 4101311  | 
 | HC1-14_GGCTAC-CGCTATG_L002_R1_001.fastq.gz    | 2473     |
 | HC1-15_CGATGT-CGTACG_L002_R1_001.fastq.gz     | 2960842  |
 | HC1-17_ACAGTG-ATGCAT_L002_R1_001.fastq.gz     | 5769741  |
@@ -138,11 +148,11 @@ FASTQ files:
 | HC3-8_TAGCTT-TCATG_L001_R1_001.fastq.gz       | 2604877  |
 | HC3-9_ACAGTG-ATGAGCAC_L001_R1_001.fastq.gz    | 3572907  |
 | HC4-12A_CTTGTA-GATCTCT_L001_R1_001.fastq.gz   | 1830273  |
-| HC4-12w_GGCTAC-GACGT_L001_R1_001.fastq.gz     | 2549597  |
+| HC4-12w_GGCTAC-GACGT_L001_R1_001.fastq.gz     | 2549597  |     3 | HC4-11 |
 | HC4-13A_GATCAG-TCAGCAC_L001_R1_001.fastq.gz   | 2432449  |
-| HC4-13w_CAGATC-GACGT_L001_R1_001.fastq.gz     | 2132608  |
+| HC4-13w_CAGATC-GACGT_L001_R1_001.fastq.gz     | 2132608  |     3  |  HC4-10 |
 | HC4-14_ACTTGA-TCAGCAC_L001_R1_001.fastq.gz    | 2721426  |
-| HC4-15w_TTAGGC-TCAGCAC_L001_R1_001.fastq.gz   | 1989595  |
+| HC4-15w_TTAGGC-TCAGCAC_L001_R1_001.fastq.gz   | 1989595  |  3  |  HC4-15 |
 | HC4-16_CTTGTA-ATGCAT_L001_R1_001.fastq.gz     | 2611212  |
 | HC4-17_ATCACG-CGCTATG_L001_R1_001.fastq.gz    | 3279     |
 | HC4-18_TGACCA-TCATG_L001_R1_001.fastq.gz      | 2347454  |
