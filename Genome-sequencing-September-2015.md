@@ -3,7 +3,7 @@
 #### Sequencing and draft genome assembly will be performed by Beijing Genomics Institute (BGI).
 ---
 ##### Sequencing Details
-[BGI Contract](https://github.com/RobertsLab/project-olympia.oyster-genomic/blob/master/docs/contract_BGI_Olurida_denovo_F15FTSUSAT0327.pdf)
+[BGI Contract (F15FTSUSAT0327)](https://github.com/RobertsLab/project-olympia.oyster-genomic/blob/master/docs/contract_BGI_Olurida_denovo_F15FTSUSAT0327.pdf)
 - Sequencing & Assembly
 - 100x coverage
 - HiSeq4000
