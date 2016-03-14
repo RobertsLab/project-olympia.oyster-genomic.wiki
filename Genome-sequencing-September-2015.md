@@ -42,6 +42,8 @@
 - [20151215_F15FTSUSAT0327_QC_Report.pdf](https://github.com/RobertsLab/project-olympia.oyster-genomic/blob/master/20151215_F15FTSUSAT0327_QC_Report.pdf): DNA quality is OK. Cumulative quantity of DNA sent to BGI is sufficient to proceed with sequencing all library sizes.
 
 ##### Data receipt date(s), format(s), description, and storage location:
+###### Data: FASTQ sequencing files
+
 Received: 20160127
 
 Format: FASTQ (Illumina HiSeq4000)
@@ -70,3 +72,22 @@ Files:
 | 160103_I137_FCH3V5YBBXX_L5_WHOSTibkDCAADWAAPEI-74_2.fq.gz | 95270180 | 2000bp      | PE50       |
 | 160103_I137_FCH3V5YBBXX_L6_WHOSTibkDCAADWAAPEI-74_1.fq.gz | 92524416 | 2000bp      | PE50       |
 | 160103_I137_FCH3V5YBBXX_L6_WHOSTibkDCAADWAAPEI-74_2.fq.gz | 92524416 | 2000bp      | PE50       |
+
+---
+
+
+###### Data: Initial genome assembly
+
+Received: 20160314
+
+Formats: TXT, FASTA
+
+Location: http://owl.fish.washington.edu/O_lurida_genome_assemblies_BGI/20160314/
+
+Files:
+
+| FILENAME         | DESCRIPTION                                                   |
+|------------------|---------------------------------------------------------------|
+| md5.txt          | Checksum file to verify integrity of files after downloading. |
+| N50.txt          | Contains limited stats on scaffolds provided.                 |
+| scaffold.fa.fill | A FASTA file of scaffolds.                                    |
