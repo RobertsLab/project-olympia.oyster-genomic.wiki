@@ -14,17 +14,22 @@
 
 ##### Sample(s):
 
+1NF1A, INF2A, INF4A - INF33A
+
+1SN1A - 1SN32A
+
+1HL1A - 1HL17A, 1HL19A - 1HL29A, 1HL31A, 1HL33A - 1HL35A
 
 ##### DNA extraction date(s), tissue(s), method(s), and personnel:
 
+Performed by BGI.
 
 ##### Library construction date(s) and personnel:
 
-
+Performed by BGI.
 --- 
 #### Sequencing Details
 ##### Sequencing:
-
 
 - BGI
     - HiSeq4000
@@ -35,7 +40,8 @@
 
 
 ##### QC Report(s) and brief summaries:
-
+- [20160105_F15FTSUSAT0768_QC_Report.pdf
+](https://github.com/RobertsLab/project-olympia.oyster-genomic/blob/master/docs/20160105_F15FTSUSAT0768_QC_Report.pdf)
 
 ##### Data receipt date(s), format(s), description, and storage location:
 
@@ -245,10 +251,3 @@ Files:
 | 1SN_9A_2.fq.gz  | 3177205 |
 | UnKnow_1.fq.gz  | 7344729 |
 | UnKnow_2.fq.gz  | 7344729 |
-
-Samples:
-1NF1A, INF2A, INF4A - INF33A
-
-1SN1A - 1SN32A
-
-1HL1A - 1HL17A, 1HL19A - 1HL29A, 1HL31A, 1HL33A - 1HL35A
