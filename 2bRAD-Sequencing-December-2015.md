@@ -83,7 +83,7 @@ Format: FASTQ and Raw Illumina output
 Location: http://owl.fish.washington.edu/nightingales/O_lurida/2bRAD_Dec2015
 
 Files:
-> Raw Illumina Output & FASTQ files (gzipped tarball): [20151224_2bRAD_genewiz.tar.gz]()
+> Raw Illumina Output & FASTQ files (gzipped tarball): [Project_BS1511196_R2_02.tar.gz](http://owl.fish.washington.edu/nightingales/O_lurida/2bRAD_Dec2015/Project_BS1511196_R2_02.tar.gz)
 
 > Genewiz did the demultiplexing. Some of the sample names were incorrect, however, and were corrected in subsequent analysis files (will likely be updated in raw files too?). There should also be 5 "undetermined_indices.fastq" files for each lane of sequencing with reads that did not match one of the indices. 
 
