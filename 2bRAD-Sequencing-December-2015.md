@@ -76,7 +76,7 @@
 
 Received: 20151231
 
-Total number of files: 308
+Total number of files: 321
 
 Format: FASTQ and Raw Illumina output
 
