@@ -9,7 +9,7 @@
 
 
 ##### Sample collection date(s), sample tissue(s), storage method, storage location, personnel:
-- [20151124](http://onsnetwork.org/kubu4/2015/11/30/sample-submission-oly-oyster-bay-tissues-for-gbs/)
+- [20151124](http://onsnetwork.org/kubu4/2015/11/30/sample-submission-oly-oyster-bay-tissues-for-gbs/), whole body, frozen @ -80C, stored @ -80c (entirety of samples were sent for sequencing), Steven/Brent/Jake
 
 
 ##### Sample(s):
