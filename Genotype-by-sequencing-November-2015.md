@@ -1,4 +1,4 @@
-### Progress of high-throughput genotype-by-sequencing (GBS), and analysis, of Olympia oyster (<em>Ostrea lurida</em>).
+### Progress of high-throughput genotype-by-sequencing (GBS), and analysis, of three distinct populations of Olympia oysters (<em>Ostrea lurida</em>) raised in Oyster Bay.
 
 ---
 
@@ -14,11 +14,7 @@
 
 ##### Sample(s):
 
-1NF1A, INF2A, INF4A - INF33A
 
-1SN1A - 1SN32A
-
-1HL1A - 1HL17A, 1HL19A - 1HL29A, 1HL31A, 1HL33A - 1HL35A
 
 ##### DNA extraction date(s), tissue(s), method(s), and personnel:
 
@@ -27,6 +23,7 @@ Performed by BGI.
 ##### Library construction date(s) and personnel:
 
 Performed by BGI.
+
 --- 
 #### Sequencing Details
 ##### Sequencing:
@@ -42,6 +39,14 @@ Performed by BGI.
 ##### QC Report(s) and brief summaries:
 - [20160105_F15FTSUSAT0768_QC_Report.pdf
 ](https://github.com/RobertsLab/project-olympia.oyster-genomic/blob/master/docs/20160105_F15FTSUSAT0768_QC_Report.pdf)
+
+- Sequenced the following samples - selected based on QC report:
+
+        1NF1A, INF2A, INF4A - INF33A
+
+        1SN1A - 1SN32A
+
+        1HL1A - 1HL17A, 1HL19A - 1HL29A, 1HL31A, 1HL33A - 1HL35A
 
 ##### Data receipt date(s), format(s), description, and storage location:
 
