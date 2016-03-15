@@ -92,6 +92,23 @@ FASTQ files:
 
 | FILENAME                                      | READS    | Library | Sample |
 |-----------------------------------------------|----------|---------|--------|
+| AHCTV7BCXX_UnalignedDual5_lane1_Undetermined_L001_R1_001.fastq.gz | 155722611 |
+| AHCTV7BCXX_UnalignedDual6_lane1_Undetermined_L001_R1_001.fastq.gz | 161584091 |
+| AHCTV7BCXX_UnalignedDual7_lane1_Undetermined_L001_R1_001.fastq.gz | 144750481 |
+| AHCTV7BCXX_UnalignedDual8_lane1_Undetermined_L001_R1_001.fastq.gz | 175267582 |
+| AHCTVKBCXX_Unaligned6_lane1_Undetermined_L001_R1_001.fastq.gz     | 115549984 |
+| AHCTVKBCXX_Unaligned6_lane2_Undetermined_L002_R1_001.fastq.gz     | 141164573 |
+| AHCTVKBCXX_UnalignedDual5_lane1_Undetermined_L001_R1_001.fastq.gz | 135581455 |
+| AHCTVKBCXX_UnalignedDual5_lane2_Undetermined_L002_R1_001.fastq.gz | 156456924 |
+| AHCTVKBCXX_UnalignedDual7_lane1_Undetermined_L001_R1_001.fastq.gz | 138863398 |
+| AHCTVKBCXX_UnalignedDual7_lane2_Undetermined_L002_R1_001.fastq.gz | 152625882 |
+| AHCTVKBCXX_UnalignedDual8_lane1_Undetermined_L001_R1_001.fastq.gz | 156527984 |
+| AHCTVKBCXX_UnalignedDual8_lane2_Undetermined_L002_R1_001.fastq.gz | 183575566 |
+| AHFYH7BCXX_Unaligned6_lane1_Undetermined_L001_R1_001.fastq.gz     | 123225782 |
+| AHFYH7BCXX_Unaligned6_lane2_Undetermined_L002_R1_001.fastq.gz     | 175194657 |
+| AHFYH7BCXX_UnalignedDual5_lane1_Undetermined_L001_R1_001.fastq.gz | 139242901 |
+| AHFYH7BCXX_UnalignedDual7_lane1_Undetermined_L001_R1_001.fastq.gz | 125091422 |
+| AHFYH7BCXX_UnalignedDual8_lane1_Undetermined_L001_R1_001.fastq.gz | 146618279 |
 | HC1-10_ACAGTG-ATGCAT_L001_R1_001.fastq.gz     | 1853604  |         | HC1-10
 | HC1-11_CTTGTA-ATGCAT_L002_R1_001.fastq.gz     | 2685751  |        | HC1-11
 | HC1-12_TAGCTT-GACGT_L002_R1_001.fastq.gz      | 1817265  | |         HC1-12 |
