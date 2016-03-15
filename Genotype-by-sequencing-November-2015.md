@@ -13,7 +13,11 @@
 
 
 ##### Sample(s):
+1NF1A - INF36A (Originated from North Sound/Fidalgo Bay)
 
+1SN1A - 1SN36A (Originated from South Sound/Oyster Bay)
+
+1HL1A - 1HL36A (Originated from Hood Canal/Dabob Bay)
 
 
 ##### DNA extraction date(s), tissue(s), method(s), and personnel:
