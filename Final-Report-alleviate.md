@@ -1,4 +1,4 @@
-This project set out to provide essential information on local population structure of Olympia oysters so restoration efforts can be carried out in an efficient and environmentally sustainable manner. The overarching experimental design associated with this project included a reciprocal transplant experiment among three sites across Puget Sound, along with the three populations also being grown out at a fourth site (Clam Bay, Manchester WA). In addition to the array of data we produced about at the differences in populations of oysters in Puget Sound, we also developed procedures and resources that will contribute to aquaculture practices and fundamental biological investigations. Specifically, as part of research activities we were able to    
+This project set out to provide essential information on local population structure of Olympia oysters such that restoration efforts can be carried out in an efficient and environmentally sustainable manner. The overarching experimental associated with this project included a reciprocal transplant of oysters among three sites across Puget Sound, along with the three populations also being grown out at a fourth site (Clam Bay, Manchester WA). In addition to the array of data we produced about differences in populations of oysters in Puget Sound, we also developed procedures and resources that will contribute to aquaculture practices and fundamental biological investigations. Specifically, as part of research activities we were able to    
 1. Develop an anesthesia procedure for non-lethal sampling     
 2. Define improved breeding procedures for conservation aquaculture    
 3. Develop significant genomic resources for the Olympia oyster     
@@ -9,6 +9,16 @@ As for the characterization of local populations of Olympia oyster in Puget Soun
 3. Growth and survival of F2 oysters under hatchery conditions    
 4. Epigenetic and genetic degree of local population differentiation    
 
-In the remainder of this report we will first describe the findings of these four core studies followed by how this combined data could be used be resources managers. Then we will describe the procedures and resources developed as part of work that have immediate impacts beyond our study area.
+In the remainder of this report we will first describe the findings of these four core studies followed by how these combined data will be used be resources managers. Then we will describe the procedures and resources developed as part of work that have immediate impacts beyond our study area.
 
 ### A.1. Field performance of oysters in transplant experiment  
+
+### A.2. Differential response to stress of oyster populations as measured by gene expression     
+### A.3. Growth and survival of F2 oysters under hatchery conditions    
+### A.4. Epigenetic and genetic degree of local population differentiation 
+
+### A.5 Implications for resource managers
+
+### B.1. Develop an anesthesia procedure for non-lethal sampling     
+### B.2. Define improved breeding procedures for conservation aquaculture    
+### B.3. Develop significant genomic resources for the Olympia oyster
