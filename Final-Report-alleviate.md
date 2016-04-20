@@ -68,7 +68,11 @@ Reproductive output and growth rate were used as fitness proxies. Reproductive o
  
      
 ### A.4. Epigenetic and genetic degree of local population differentiation 
-In conjunction with 
+In conjunction with examining growth and survival of F2s in order to determine if population difference were independent of environmental factors, we also characterized genetic and epigenetic differences in our target populations. In order to examine genetic differentiation of the three populations we characterized single nucleotide polymorphisms (SNPs). ​Using a 2bRAD reduced-representation sequencing approach, we sequenced 279 individuals with roughly equal representation of all three populations.  To date we have identified 3,510 SNPs confidently genotyped in at least 50% of samples examined. 
+​
+​To get an estimate of population differentiation among our three populations, we thinned our dataset and selected 882 SNPs genotyped in at least 70% of 59 individuals. Using Weir and Cockerham's 1984 FST estimator for each SNP, we found a mean FST of 0.0528 for all 59 individuals as three subpopulations. Eight SNPs had elevated values of FST over 0.4. Average pairwise FST between the Oyster Bay and Hood Canal populations is 0.0668, with 24 SNPs having an FST over 0.4. 
+
+The program Bayescan will be used on the full dataset of 245 individuals to identify other potential outlier loci that may be under selection. Once the genome has been annotated, we can assign putative function to these loci.
 
 
 
