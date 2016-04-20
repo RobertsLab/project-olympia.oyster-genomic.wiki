@@ -20,15 +20,15 @@ Three bays (ie. Fidalgo Bay, Dabob Bay, and Oyster Bay) within Puget Sound were 
 In summary, Ostrea lurida from Dabob Bay had higher survival at all sites but lower reproductive activity and growth (Figure 1 and 2). Oysters from
 Oyster Bay demonstrated greater reproductive activity at all sites with moderate growth and survival (Figure 1). Together these data suggest the existence of O. lurida population structure within Puget Sound and provide information on how broodstock should be selected for restoration purposes.
 
-<img src="http://eagle.fish.washington.edu/cnidarian/skitch/O_luridaSurvey_V4_JSR_docx_1CC80880.png" alt="O_luridaSurvey_V4_JSR_docx_1CC80880.png"/>
+<img src="http://eagle.fish.washington.edu/cnidarian/skitch/O_luridaSurvey_V4_JSR_docx_1CC80880.png" alt="O_luridaSurvey_V4_JSR_docx_1CC80880.png" width = "75%"/>
 
 Figure 1. Proportion survival for three Ostrea lurida populations at four locations; Southern site (A), Central site (B), Hood Canal site (C), and Northern site (D). Lowercase letters (a, b, c) are significant differences. 
 
-<img src="http://eagle.fish.washington.edu/cnidarian/skitch/Screenshot_4_20_16__11_59_AM_1CC808FE.png" alt="Screenshot_4_20_16__11_59_AM_1CC808FE.png"/>
+<img src="http://eagle.fish.washington.edu/cnidarian/skitch/Screenshot_4_20_16__11_59_AM_1CC808FE.png" alt="Screenshot_4_20_16__11_59_AM_1CC808FE.png" width = "75%"/>
 
-<img src="http://eagle.fish.washington.edu/cnidarian/skitch/O_luridaSurvey_V4_JSR_docx_1CC80910.png" alt="O_luridaSurvey_V4_JSR_docx_1CC80910.png"/>
+<img src="http://eagle.fish.washington.edu/cnidarian/skitch/O_luridaSurvey_V4_JSR_docx_1CC80910.png" alt="O_luridaSurvey_V4_JSR_docx_1CC80910.png" width = "75%"/>
 
-<img src="http://eagle.fish.washington.edu/cnidarian/skitch/O_luridaSurvey_V4_JSR_docx_1CC80923.png" alt="O_luridaSurvey_V4_JSR_docx_1CC80923.png"/>
+<img src="http://eagle.fish.washington.edu/cnidarian/skitch/O_luridaSurvey_V4_JSR_docx_1CC80923.png" alt="O_luridaSurvey_V4_JSR_docx_1CC80923.png" width = "75%"/>
 
 Figure 2.  Percent Brooding Females from Each Population at Each Sample Date at Oyster Bay (top), Fidalgo (middle), and Manchester (bottom).
 Percent determined by number of brooding females (Br) divided by number of open oysters (T) or %=(Br/T)*100. Blue = Dabob, Purple = Fidalgo, Orange = Oyster Bay.
@@ -43,7 +43,7 @@ Based on the results of the transplant experiment and apparent differences in st
 More specifically oysters from each population were brought to the lab and subjected to acute temperature stress (38°C water for 1 hour; n=14 per population), mechanical stress (1000 rpm x 5 min; n=14) or served as controls (maintained at 8°C; n=14). Oysters were placed back in 8°C seawater and sampled at 1 hour post stress (n=8).  Six oysters were also monitored daily for 14 days to assess survival. Ctenidia and mantle tissue was dissected and stored in RNAzol RT (Molecular Research Center, Inc.) at -80°C for later analysis. Quantitative PCR was carried out on the nine genes listed in table 1. 
 
 
-<img src="http://eagle.fish.washington.edu/cnidarian/skitch/Screenshot_4_20_16__12_10_PM_1CC80BC5.png" alt="Screenshot_4_20_16__12_10_PM_1CC80BC5.png"/>
+<img src="http://eagle.fish.washington.edu/cnidarian/skitch/Screenshot_4_20_16__12_10_PM_1CC80BC5.png" alt="Screenshot_4_20_16__12_10_PM_1CC80BC5.png" width = "75%"/>
 
 Table 1. Table of qPCR Primers for genes of interest
 
@@ -57,22 +57,30 @@ This complete study is published at
 To test if differences in fitness observed in the reciprocal transplant experiment were consistent in F2s raised in controlled, common conditions, we conducted a common garden study in Summer 2015 with ~100 F1 oysters from each population at the K. K. Chew Center for Shellfish Restoration and Research in Manchester, WA. Concerns over transgenerational effects would be mitigated if F2 animals reared in the same environment showed similar interpopulation differences as the F1s. Oysters from each population were spawned in 5 groups of 20 oysters to promote genetic diversity. Newly released larvae were combined based on population and reared in 100 L tanks. After reaching >160 μm in size (as determined by filtering over mesh screens), larvae were moved into a second tank and raised until close to metamorphosis (> 224 μm). Juveniles reaching metamorphosis at the same time were established on 10 cm x 10 cm PVC tiles before being placed in nearby Clam Bay to grow for 10 weeks. 
 Reproductive output and growth rate were used as fitness proxies. Reproductive output was estimated by counting the number of spawned larvae from each group (Figure 3). Similar to the reciprocal transplant experiment, oysters from Oyster Bay showed the earliest and greatest reproductive output.  To measure larval growth rate, ~700 one-day old larvae were raised in 1 L beakers for 2 weeks with daily water changes, with 6 replicates per population. Samples of 100 larvae were taken 3 times throughout this period and measured using a microscope and ImageJ. In analysis of protoshell length in 20 seven-day-old larvae from each population, size varied significantly among populations and the larvae from Oyster Bay were significantly larger than those from Oyster Bay (Figure 4). After establishing on the PVC tiles, juveniles were measured at three time points over 10 weeks, from August 2015 to November 2015.  A measurement of approximately 30 juvenile oysters from each population in October was consistent with the larvae measurements and reciprocal transplant results in that oysters from South Sound were significantly larger than those from Hood Canal (Figure 5) These results are concordant  with the reciprocal transplant indicating that phenotypic differences in size may indeed be due to genetic factors and not environmental effects.  
 
-<img src="http://eagle.fish.washington.edu/cnidarian/skitch/Screenshot_4_20_16__12_28_PM_1CC80FC5.png" alt="Screenshot_4_20_16__12_28_PM_1CC80FC5.png"/>
+<img src="http://eagle.fish.washington.edu/cnidarian/skitch/Screenshot_4_20_16__12_28_PM_1CC80FC5.png" alt="Screenshot_4_20_16__12_28_PM_1CC80FC5.png" width = "75%"/>
  Figure 3. Reproductive output
  
- <img src="http://eagle.fish.washington.edu/cnidarian/skitch/size_report_docx__page_1_of_2__1CC811CB.png" alt="size_report_docx__page_1_of_2__1CC811CB.png"/>
+ <img src="http://eagle.fish.washington.edu/cnidarian/skitch/size_report_docx__page_1_of_2__1CC811CB.png" alt="size_report_docx__page_1_of_2__1CC811CB.png" width = "75%"/>
  Figure 4. Protoshell length in 27 day old larvae.
  
- <img src="http://eagle.fish.washington.edu/cnidarian/skitch/Screenshot_4_20_16__12_40_PM_1CC812BC.png" alt="Screenshot_4_20_16__12_40_PM_1CC812BC.png"/>
+ <img src="http://eagle.fish.washington.edu/cnidarian/skitch/Screenshot_4_20_16__12_40_PM_1CC812BC.png" alt="Screenshot_4_20_16__12_40_PM_1CC812BC.png" width = "75%"/>
  Figure 5. Size measurements of oysters on tiles. 
  
      
 ### A.4. Epigenetic and genetic degree of local population differentiation 
 In conjunction with examining growth and survival of F2s in order to determine if population difference were independent of environmental factors, we also characterized genetic and epigenetic differences in our target populations. In order to examine genetic differentiation of the three populations we characterized single nucleotide polymorphisms (SNPs). ​Using a 2bRAD reduced-representation sequencing approach, we sequenced 279 individuals with roughly equal representation of all three populations.  To date we have identified 3,510 SNPs confidently genotyped in at least 50% of samples examined. 
 ​
-​To get an estimate of population differentiation among our three populations, we thinned our dataset and selected 882 SNPs genotyped in at least 70% of 59 individuals. Using Weir and Cockerham's 1984 FST estimator for each SNP, we found a mean FST of 0.0528 for all 59 individuals as three subpopulations. Eight SNPs had elevated values of FST over 0.4. Average pairwise FST between the Oyster Bay and Hood Canal populations is 0.0668, with 24 SNPs having an FST over 0.4. 
+​To get an estimate of population differentiation among our three populations, we thinned our dataset and selected 882 SNPs genotyped in at least 70% of 59 individuals. Using Weir and Cockerham's 1984 FST estimator for each SNP, we found a mean FST of 0.0528 for all 59 individuals as three subpopulations. Eight SNPs had elevated values of FST over 0.4. Average pairwise FST was highest between the Oyster Bay and Hood Canal populations (0.0668), with 24 SNPs having an FST over 0.4. Pairwise FSTs in comparing Fidalgo - Hood Canal and Oyster Bay to Fidalgo were 0.0433 and 0.0485, respectively. 
+***Together these results indicate there is population differences however some gene flow likely exists***. There are also some specific loci that are segregating more among populations and could be associated with population specific traits.  
 
-The program Bayescan will be used on the full dataset of 245 individuals to identify other potential outlier loci that may be under selection. Once the genome has been annotated, we can assign putative function to these loci.
+For the first time in this species, we also characterized the potential epigenetic component of population differences. Two confirm that the epigenetic signature of DNA methylation persists in 
+
+
+<img src="http://eagle.fish.washington.edu/cnidarian/skitch/Screenshot_4_20_16__1_21_PM_1CC81C4E.png" alt="Screenshot_4_20_16__1_21_PM_1CC81C4E.png" width = "75%" width = "75%"/>
+
+
+<img src="http://eagle.fish.washington.edu/cnidarian/skitch/Screenshot_4_20_16__1_22_PM_1CC81C6F.png" alt="Screenshot_4_20_16__1_22_PM_1CC81C6F.png" width = "75%"/>
+
 
 
 
