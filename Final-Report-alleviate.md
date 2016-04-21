@@ -39,7 +39,7 @@ Percent determined by number of brooding females (Br) divided by number of open 
 
 Differences in life history traits among Ostrea lurida populations grown in different locations within Puget Sound, WA suggest adaptations possibly linked with environmental cues. High survival, low growth, and low reproductive activity of the Dabob Bay population is likely due to extreme environmental variation at their home site leading to improved stress resilience. The greater proportion of brooding females in the Oyster Bay population and reduced environmental energy needed to induce peak spawning may be related to positive selection pressure for early spawners due to warmer temperature trends at their home site. Findings from this study indicate possible local adaptation in two of the three populations observed but there may be other factors dictating observed phenotypes, including the fact is we do not know broodstock used here were from local parents.
 
-This complete work is published at 
+This complete work is published: Heare JE, Blake B, Davis JP, Vadopalas B, Roberts SB. (2015) Evidence of _Ostrea lurida_ (Carpenter 1864) population structure in Puget Sound, WA. PeerJ PrePrints 3:e1986 https://doi.org/10.7287/peerj.preprints.704v4
 
 ### A.2. Differential response to stress of oyster populations as measured by gene expression     
 
@@ -54,7 +54,8 @@ Table 1. Table of qPCR Primers for genes of interest
 Without considering separate populations, acute heat shock resulted in increase in expression of CARM and H2AV. An increase in expression of CRAF  occurred upon exposure to mechanical stress.There was a clear difference in response to stress in oysters from Oyster Bay as compared to oysters from Dabob and Fidalgo Bays. Specifically, upon heat shock H2AV expression was increased when compared to the control. When exposed to mechanical stress BMP2 and GRB2 expression was decreased in the Oyster Bay population, whereas there was no response in the other populations.HSP70 gene expression was only different when comparing temperature and mechanical stress that was driven primarily by changes in expression in the Oyster Bay population. 
 Contrary to our hypothesis, oysters from Oyster Bay demonstrated the greatest difference in response to stress compared to the other populations. Specifically oyster originally from Oyster Bay, had an increase in H2AV expression during heat stress as compared to control, a decrease in BMP2 and GRB2 upon mechanical stress, and differences in HSP70 expression between the two treatments. While only speculation at this point, the gene expression pattern differences observed here with oysters from Oyster Bay coupled with corresponding field-based observation that this population has the greatest reproductive activity, could indicate this population has a greater ability to effectively respond to energy demands.  This trait could certainly be perceived as advantageous for restoration purposes. On the other hand, the results of the gene expression analysis does suggest population differences. Caution should be used in using non-local stocks when structure exists, as it is possible to have supplemented oysters outcompete the native population or to create hybrids that are ultimately less fit than the native counter parts. 
 
-This complete study is published at 
+This complete study is published: Heare JE, White SJ, Roberts SB. (2015) Differential response to stress in _Ostrea lurida_ (Carpenter 1864) as measured by gene expression. PeerJ PrePrints 3:e1994 https://doi.org/10.7287/peerj.preprints.1595v1
+
 
 ### A.3. Growth and survival of F2 oysters under hatchery conditions 
 
@@ -108,7 +109,7 @@ In addition to the array of data we produced concerning differences in populatio
 ### B.1. Develop an anesthesia procedure for non-lethal sampling   
 One key metric to understand adaptive divergence in Olympia oysters is reproduction, a fitness component. Reproductive timing and effort differences among populations reared in a common environment can indicate local adaptation. Targeting these metrics heretofore required sacrificing many Olympia oysters to find a subset of active brooders. We developed a simple, nonlethal field procedure to anesthetize Olympia oysters, causing them to gape sufficiently to ascertain brooding status, enable collection of broods, and/or facilitate tissue sampling.  Briefly, the method involves 45 min exposure to air, followed by immersion in 83 mM MgSO4 for 45 min. After testing the method in the lab, the method was used in our field study on a weekly basis to obtain reproductive timing and population proportion data.  Repeated exposure of Olympia oysters to the anesthetic resulted in no detectable mortality or adverse effects. The anesthesia method has been used in at least 3 other Olympia oyster research projects (B. Becker, UW Tacoma, personal communication; J. Barber, Swinomish Tribe, personal communication; D. Zacherl, CSU Fullerton, personal communication).  The method and field application are currently being prepared for submission for publication.
 
-  
+<img src="http://eagle.fish.washington.edu/cnidarian/skitch/olyo_-_Manchester_Visit_4-30-14_1CC95E32.png" alt="olyo_-_Manchester_Visit_4-30-14_1CC95E32.png" width = "75%"/>  
 
 
 Figure 8. Photograph of oysters subjected to anesthesia procedure prior to sampling.
@@ -125,8 +126,9 @@ We used 7 microsatellite loci to compare diversity metrics between a random wild
 
 ### B.3. Develop significant genomic resources for the Olympia oyster
 
-As part of this project and complementary efforts we have been able to generate a wealth of genomic data including RNA-Seq, RAD-Seq, Bisulfite Sequencing, and Whole Genome Shotgun data. One transcriptome has been published xxxxxxx with all data publicly available at xxxxxxxxx. We have also developed a webpage to make these data more easily accessible (xxxxxxx). In addition we have created a genome browser where anyone can visualize these data or combine with other data (Figure xxx). While much of these data provided core information for us to be able to characterize local population of Olympia oysters, we suspect these data will provide important resources for others involved in aquaculture, biological, and environmental studies. 
+As part of this project and complementary efforts we have been able to generate a wealth of genomic data including RNA-Seq, RAD-Seq, Bisulfite Sequencing, and Whole Genome Shotgun data. One transcriptome has been published (Timmins-Schiffman EB, Friedman CS, Metzger DC, White SJ and Roberts SB. (2013) Genomic resource development for shellfish of conservation concern Molecular Ecology Resources. doi:10.1111/1755-0998.12052) with all data publicly available at http://owl.fish.washington.edu/nightingales/O_lurida/. We have also developed a webpage to make these data more easily accessible (http://oystergen.es/olympia/). In addition we have created a genome browser where anyone can visualize these data or combine with other data (Figure 9). While much of these data provided core information for us to be able to characterize local population of Olympia oysters, we suspect these data will provide important resources for others involved in aquaculture, biological, and environmental studies. 
 
 
+<img src="http://eagle.fish.washington.edu/cnidarian/skitch/JBrowse_scaffold3680_9487__72804_1CBB0254_png__1134×790__1CC95D29.png" alt="JBrowse_scaffold3680_9487__72804_1CBB0254_png__1134×790__1CC95D29.png" width = "75%"/>
 
-Figure 9. Screenshot of Olympia oyster genome browser available at xxxxxxx
+Figure 9. Screenshot of Olympia oyster genome browser available at https://genomevolution.org/coge.
