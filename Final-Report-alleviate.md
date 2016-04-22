@@ -16,6 +16,8 @@ As for the characterization of local populations of Olympia oyster in Puget Soun
 
 In the remainder of this report we will first describe the findings of these four core studies followed by how these combined data will be used be resources managers (Section A). Then we will describe the procedures and resources developed as part of work that have immediate impacts beyond our study area (Section B).
 
+---
+
 ### A.1. Field performance of oysters in transplant experiment  
 For this study three geographically separated, discrete groups of _O. lurida_ within Puget Sound were selected. These animals were brought to a hatchery, spawned, and the offspring from each population outplanted back to the bays selected. This approach enables observations about how differing natural environments with resident oyster populations may affect both local and non local populations over time.
 
@@ -24,15 +26,15 @@ Three bays (ie. Fidalgo Bay, Dabob Bay, and Oyster Bay) within Puget Sound were 
 In summary, oysters from Dabob Bay had higher survival at all sites but lower reproductive activity and growth (Figure 1 and 2). Oysters from
 Oyster Bay demonstrated greater reproductive activity at all sites with moderate growth and survival (Figure 1). Together these data suggest the existence of oyster population structure within Puget Sound and provide information on how broodstock should be selected for restoration purposes.
 
-<img src="http://eagle.fish.washington.edu/cnidarian/skitch/O_luridaSurvey_V4_JSR_docx_1CC80880.png" alt="O_luridaSurvey_V4_JSR_docx_1CC80880.png" width = "75%"/>
+<img src="http://eagle.fish.washington.edu/cnidarian/skitch/O_luridaSurvey_V4_JSR_docx_1CC80880.png" alt="O_luridaSurvey_V4_JSR_docx_1CC80880.png" width = "50%"/>
 
 Figure 1. Proportion survival for three oyster populations at four locations; Southern site (A), Central site (B), Hood Canal site (C), and Northern site (D). Lowercase letters (a, b, c) are significant differences. 
 
-<img src="http://eagle.fish.washington.edu/cnidarian/skitch/Screenshot_4_20_16__11_59_AM_1CC808FE.png" alt="Screenshot_4_20_16__11_59_AM_1CC808FE.png" width = "75%"/>
+<img src="http://eagle.fish.washington.edu/cnidarian/skitch/Screenshot_4_20_16__11_59_AM_1CC808FE.png" alt="Screenshot_4_20_16__11_59_AM_1CC808FE.png" width = "50%"/>
 
-<img src="http://eagle.fish.washington.edu/cnidarian/skitch/O_luridaSurvey_V4_JSR_docx_1CC80910.png" alt="O_luridaSurvey_V4_JSR_docx_1CC80910.png" width = "75%"/>
+<img src="http://eagle.fish.washington.edu/cnidarian/skitch/O_luridaSurvey_V4_JSR_docx_1CC80910.png" alt="O_luridaSurvey_V4_JSR_docx_1CC80910.png" width = "50%"/>
 
-<img src="http://eagle.fish.washington.edu/cnidarian/skitch/O_luridaSurvey_V4_JSR_docx_1CC80923.png" alt="O_luridaSurvey_V4_JSR_docx_1CC80923.png" width = "75%"/>
+<img src="http://eagle.fish.washington.edu/cnidarian/skitch/O_luridaSurvey_V4_JSR_docx_1CC80923.png" alt="O_luridaSurvey_V4_JSR_docx_1CC80923.png" width = "50%"/>
 
 Figure 2.  Percent Brooding Females from Each Population at Each Sample Date at Oyster Bay (top), Fidalgo (middle), and Manchester (bottom).
 Percent determined by number of brooding females (Br) divided by number of open oysters (T) or %=(Br/T)*100. 
@@ -48,7 +50,7 @@ Based on the results of the transplant experiment and apparent differences in st
 More specifically oysters from each population were brought to the lab and subjected to acute temperature stress (38°C water for 1 hour; n=14 per population), mechanical stress (1000 rpm x 5 min; n=14) or served as controls (maintained at 8°C; n=14). Oysters were placed back in 8°C seawater and sampled at 1 hour post stress (n=8).  Six oysters were also monitored daily for 14 days to assess survival. Ctenidia and mantle tissue was dissected and stored in RNAzol RT (Molecular Research Center, Inc.) at -80°C for later analysis. Quantitative PCR was carried out on the nine genes listed in table 1. 
 
 
-<img src="http://eagle.fish.washington.edu/cnidarian/skitch/Screenshot_4_20_16__12_10_PM_1CC80BC5.png" alt="Screenshot_4_20_16__12_10_PM_1CC80BC5.png" width = "75%"/>
+<img src="http://eagle.fish.washington.edu/cnidarian/skitch/Screenshot_4_20_16__12_10_PM_1CC80BC5.png" alt="Screenshot_4_20_16__12_10_PM_1CC80BC5.png" width = "50%"/>
 
 Table 1. Table of qPCR Primers for genes of interest
  
@@ -57,22 +59,21 @@ Contrary to our hypothesis, oysters from Oyster Bay demonstrated the greatest di
 
 This complete study is published: Heare JE, White SJ, Roberts SB. (2015) Differential response to stress in _Ostrea lurida_ (Carpenter 1864) as measured by gene expression. PeerJ PrePrints 3:e1994 https://doi.org/10.7287/peerj.preprints.1595v1
 
-
 ### A.3. Growth and survival of F2 oysters under hatchery conditions 
 
 To test if differences in fitness observed in the reciprocal transplant experiment were consistent in F2s raised in controlled, common conditions, we conducted a common garden study in Summer 2015 with ~100 F1 oysters from each population at the K. K. Chew Center for Shellfish Restoration and Research in Manchester, WA. Concerns over transgenerational effects would be mitigated if F2 animals reared in the same environment showed similar interpopulation differences as the F1s. Oysters from each population were spawned in 5 groups of 20 oysters to promote genetic diversity. Newly released larvae were combined based on population and reared in 100 L tanks. After reaching >160 μm in size (as determined by filtering over mesh screens), larvae were moved into a second tank and raised until close to metamorphosis (> 224 μm). Juveniles reaching metamorphosis at the same time were established on 10 cm x 10 cm PVC tiles before being placed in nearby Clam Bay to grow for 10 weeks. 
 
 Reproductive output and growth rate were used as fitness proxies. Reproductive output was estimated by counting the number of spawned larvae from each group (Figure 3). Similar to the reciprocal transplant experiment, oysters from Oyster Bay showed the earliest and greatest reproductive output.  To measure larval growth rate, ~700 one-day old larvae were raised in 1 L beakers for 2 weeks with daily water changes, with 6 replicates per population. Samples of 100 larvae were taken 3 times throughout this period and measured using a microscope and ImageJ. In analysis of protoshell length in 20 seven-day-old larvae from each population, size varied significantly among populations and the larvae from Oyster Bay were significantly larger than those from Oyster Bay (Figure 4). After establishing on the PVC tiles, juveniles were measured at three time points over 10 weeks, from August 2015 to November 2015.  A measurement of approximately 30 juvenile oysters from each population in October was consistent with the larvae measurements and reciprocal transplant results in that oysters from South Sound were significantly larger than those from Hood Canal (Figure 5). These results are concordant  with the reciprocal transplant indicating that phenotypic differences in size may indeed be due to genetic factors and not environmental effects.  
 
-<img src="http://eagle.fish.washington.edu/cnidarian/skitch/Screenshot_4_20_16__12_28_PM_1CC80FC5.png" alt="Screenshot_4_20_16__12_28_PM_1CC80FC5.png" width = "75%"/>
+<img src="http://eagle.fish.washington.edu/cnidarian/skitch/Screenshot_4_20_16__12_28_PM_1CC80FC5.png" alt="Screenshot_4_20_16__12_28_PM_1CC80FC5.png" width = "50%"/>
 
 Figure 3. Reproductive output as measured by number of larvae released.
  
- <img src="http://eagle.fish.washington.edu/cnidarian/skitch/size_report_docx__page_1_of_2__1CC811CB.png" alt="size_report_docx__page_1_of_2__1CC811CB.png" width = "75%"/>
+ <img src="http://eagle.fish.washington.edu/cnidarian/skitch/size_report_docx__page_1_of_2__1CC811CB.png" alt="size_report_docx__page_1_of_2__1CC811CB.png" width = "50%"/>
 
 Figure 4. Protoshell length in 27 day old larvae.
  
- <img src="http://eagle.fish.washington.edu/cnidarian/skitch/Screenshot_4_20_16__12_40_PM_1CC812BC.png" alt="Screenshot_4_20_16__12_40_PM_1CC812BC.png" width = "75%"/>
+ <img src="http://eagle.fish.washington.edu/cnidarian/skitch/Screenshot_4_20_16__12_40_PM_1CC812BC.png" alt="Screenshot_4_20_16__12_40_PM_1CC812BC.png" width = "50%"/>
 
 Figure 5. Size measurements of oysters on tiles. 
  
@@ -87,11 +88,11 @@ _Together these results indicate there is population differences, though some ge
 For the first time in this species, we also characterized the potential epigenetic component of population differences. To confirm that the epigenetic signature of DNA methylation persists independent of environment, we characterized whole genome DNA methylation via bisulfite sequencing of Oyster Bay and Hood Canal oysters both grown out in Clam Bay. Nine individuals were sequenced and there is a clear population specific signature that likely contributes to phenotypic differences in populations (Figure 6 & 7).
 
 
-<img src="http://eagle.fish.washington.edu/cnidarian/skitch/Screenshot_4_20_16__1_21_PM_1CC81C4E.png" alt="Screenshot_4_20_16__1_21_PM_1CC81C4E.png" width = "75%" width = "75%"/>
+<img src="http://eagle.fish.washington.edu/cnidarian/skitch/Screenshot_4_20_16__1_21_PM_1CC81C4E.png" alt="Screenshot_4_20_16__1_21_PM_1CC81C4E.png" width = "50%" width = "50%"/>
 
 Figure 6. CpG methylation clustering cladogram of oysters from Oyster Bay (blue) and Hood Canal (red) grown in Clam Bay.
 
-<img src="http://eagle.fish.washington.edu/cnidarian/skitch/Screenshot_4_20_16__1_22_PM_1CC81C6F.png" alt="Screenshot_4_20_16__1_22_PM_1CC81C6F.png" width = "75%"/>
+<img src="http://eagle.fish.washington.edu/cnidarian/skitch/Screenshot_4_20_16__1_22_PM_1CC81C6F.png" alt="Screenshot_4_20_16__1_22_PM_1CC81C6F.png" width = "50%"/>
 
 Figure 7. CpG methylation PCA analysis of oysters from Oyster Bay (blue) and Hood Canal (red) grown in Clam Bay.
 
@@ -111,7 +112,7 @@ In addition to the array of data we produced concerning differences in populatio
 
 One key metric to understand adaptive divergence in Olympia oysters is reproduction, a fitness component. Reproductive timing and effort differences among populations reared in a common environment can indicate local adaptation. Targeting these metrics heretofore required sacrificing many Olympia oysters to find a subset of active brooders. We developed a simple, nonlethal field procedure to anesthetize Olympia oysters, causing them to gape sufficiently to ascertain brooding status, enable collection of broods, and/or facilitate tissue sampling.  Briefly, the method involves 45 min exposure to air, followed by immersion in 83 mM MgSO4 for 45 min. After testing the method in the lab, the method was used in our field study on a weekly basis to obtain reproductive timing and population proportion data.  Repeated exposure of Olympia oysters to the anesthetic resulted in no detectable mortality or adverse effects. The anesthesia method has been used in at least 3 other Olympia oyster research projects (B. Becker, UW Tacoma, personal communication; J. Barber, Swinomish Tribe, personal communication; D. Zacherl, CSU Fullerton, personal communication).  The method and field application are currently being prepared for submission for publication.
 
-<img src="http://eagle.fish.washington.edu/cnidarian/skitch/olyo_-_Manchester_Visit_4-30-14_1CC95E32.png" alt="olyo_-_Manchester_Visit_4-30-14_1CC95E32.png" width = "75%"/>  
+<img src="http://eagle.fish.washington.edu/cnidarian/skitch/olyo_-_Manchester_Visit_4-30-14_1CC95E32.png" alt="olyo_-_Manchester_Visit_4-30-14_1CC95E32.png" width = "50%"/>  
 
 
 Figure 8. Photograph of oysters subjected to anesthesia procedure prior to sampling.
@@ -119,8 +120,6 @@ Figure 8. Photograph of oysters subjected to anesthesia procedure prior to sampl
 ### B.2. Define improved breeding procedures for conservation aquaculture    
 
 Olympia oyster restoration in Puget Sound can in some cases be best realized using hatchery produced seed.  It is important, however, to minimize genetic differences between hatchery seed and the wild population targeted for supplementation.  A breeding plan was set up to try to ensure low differentiation between seed oysters derived from wild South Puget Sound broodstock, and a random sample of the population in South Puget Sound.  The breeding plan involved creating a series of small breeding groups of wild adults, thus ensuring genetic diversity in the population of larvae released over a period of about 2 months. To further optimize genetic diversity, the larvae/juveniles from the breeding groups were reared separately until outplanting to enable even contribution from each breeding group.
-
- 
 
 We used 7 microsatellite loci to compare diversity metrics between a random wild sample and the seed destined for restoration. We also compared commercial hatchery production (Taylor Shellfish) to the wild sample, expecting to see lower diversity. We detected no significant differentiation between the south sound wild Olympia oysters and the Taylor hatchery produced seed. In contrast, we detected low level differences between the restoration seed and the wild adults.  The same pattern was evident for the restoration seed produced in the following year. _Based on these results, the currently adopted method for restoration seed production mimics the commercial production method used by Taylor Shellfish_.  Approximately 1200 broodstock are held in a common tank and all released larvae are collected. The primary difference between the commercial and restoration method is the period of collection: for the former, collection is terminated once sufficient larvae are released for production goals, while for the latter, the restoration hatchery collects released larvae over an extended period (ca 2 mo) to capture and retain genetic variation in spawn timing which is likely of adaptive significance.
 
@@ -131,6 +130,6 @@ We used 7 microsatellite loci to compare diversity metrics between a random wild
 As part of this project and complementary efforts we have been able to generate a wealth of genomic data including RNA-Seq, RAD-Seq, Bisulfite Sequencing, and Whole Genome Shotgun data. One transcriptome has been published (Timmins-Schiffman EB, Friedman CS, Metzger DC, White SJ and Roberts SB. (2013) Genomic resource development for shellfish of conservation concern Molecular Ecology Resources. doi:10.1111/1755-0998.12052) with all data publicly available at http://owl.fish.washington.edu/nightingales/O_lurida/. We have also developed a webpage to make these data more easily accessible (http://oystergen.es/olympia/). In addition we have created a genome browser where anyone can visualize these data or combine with other data (Figure 9). While much of these data provided core information for us to be able to characterize local population of Olympia oysters, we suspect these data will provide important resources for others involved in aquaculture, biological, and environmental studies. 
 
 
-<img src="http://eagle.fish.washington.edu/cnidarian/skitch/JBrowse_scaffold3680_9487__72804_1CBB0254_png__1134×790__1CC95D29.png" alt="JBrowse_scaffold3680_9487__72804_1CBB0254_png__1134×790__1CC95D29.png" width = "75%"/>
+<img src="http://eagle.fish.washington.edu/cnidarian/skitch/JBrowse_scaffold3680_9487__72804_1CBB0254_png__1134×790__1CC95D29.png" alt="JBrowse_scaffold3680_9487__72804_1CBB0254_png__1134×790__1CC95D29.png" width = "50%"/>
 
 Figure 9. Screenshot of Olympia oyster genome browser available at https://genomevolution.org/coge.
