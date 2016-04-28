@@ -27,10 +27,13 @@ Performed by BGI.
 DNA Isolation Method: Salting Out (Proteinase K digestion, followed by sodium acetate and EtOH precip)
 
 
-
 ##### Library construction date(s) and personnel:
 
 Performed by BGI.
+
+Digestion: ApeKI (NEB)
+
+
 
 --- 
 #### Sequencing Details
