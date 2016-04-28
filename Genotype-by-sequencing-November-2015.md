@@ -80,6 +80,23 @@ Location: http://owl.fish.washington.edu/nightingales/O_lurida/20160223_gbs/
 
 Files:
 
+Raw FASTQ Files
+
+Received: 20160422
+
+Total number of files: 2
+
+Format: FASTQ
+
+Location: http://owl.fish.washington.edu/nightingales/O_lurida/20160223_gbs/
+
+| FILENAME                                                   | READS     |
+|------------------------------------------------------------|-----------|
+| 160123_I132_FCH3YHMBBXX_L4_OYSzenG1AAD96FAAPEI-109_1.fq.gz | 364261046 |
+| 160123_I132_FCH3YHMBBXX_L4_OYSzenG1AAD96FAAPEI-109_2.fq.gz | 364261046 |
+
+
+Demultioplexed FASTQ Files
 
 Received: 20160223
 
