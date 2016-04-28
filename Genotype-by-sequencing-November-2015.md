@@ -35,6 +35,7 @@ Performed by BGI.
 - BGI
     - HiSeq4000
     - 100bp PE
+    - Insert size 219bp
 
 ##### Sample submission date(s):
 - [20151130](http://onsnetwork.org/kubu4/2015/11/30/sample-submission-oly-oyster-bay-tissues-for-gbs/)
