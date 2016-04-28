@@ -74,6 +74,7 @@ Notes:
 * These are the raw FASTQ files. 
 * A tab-delimited text file that contains index sequences necessary for demultiplexing: [index.lst](http://owl.fish.washington.edu/nightingales/O_lurida/20160223_gbs/index.lst)
 * See below for de-multiplexed files provided by BGI.
+* BGI demultiplexing was performed using [Reseqtools](https://github.com/BGI-shenzhen/Reseqtools) with this script: [split.sh](http://owl.fish.washington.edu/nightingales/O_lurida/20160223_gbs/split.sh)
 
 Location: http://owl.fish.washington.edu/nightingales/O_lurida/20160223_gbs/
 
