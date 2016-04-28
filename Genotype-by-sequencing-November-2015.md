@@ -33,6 +33,8 @@ Performed by BGI.
 
 Digestion: ApeKI (NEB)
 
+Library: Illumina libraries. QC via Bioanalyzer (Agilent) and qPCR (ABI).
+
 
 
 --- 
