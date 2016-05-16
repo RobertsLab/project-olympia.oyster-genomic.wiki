@@ -105,3 +105,14 @@ Formats: TXT, FASTA, PDF, PNG, FASTQ
 Location: http://owl.fish.washington.edu/O_lurida_genome_assemblies_BGI/20160314/
 
 Files:
+
+FASTQ Files
+
+| FILENAME                                                              | READS    |
+|-----------------------------------------------------------------------|----------|
+| 51114_I191_FCH3Y35BCXX_L1_wHAIPI023992-37_1.fq.gz.clean.dup.clean.gz  | 61253141 |
+| 151114_I191_FCH3Y35BCXX_L1_wHAIPI023992-37_2.fq.gz.clean.dup.clean.gz | 61253141 |
+| 151114_I191_FCH3Y35BCXX_L2_wHAMPI023991-66_1.fq.gz.clean.dup.clean.gz | 58755925 |
+| 151114_I191_FCH3Y35BCXX_L2_wHAMPI023991-66_2.fq.gz.clean.dup.clean.gz | 58755925 |
+| 151118_I137_FCH3KNJBBXX_L5_wHAXPI023905-96_1.fq.gz.clean.dup.clean.gz | 43938762 |
+| 151118_I137_FCH3KNJBBXX_L5_wHAXPI023905-96_2.fq.gz.clean.dup.clean.gz | 43938762 |
