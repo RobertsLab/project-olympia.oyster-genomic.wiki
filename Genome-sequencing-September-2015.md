@@ -93,3 +93,15 @@ Files:
 | md5.txt          | Checksum file to verify integrity of files after downloading. |
 | N50.txt          | Contains limited stats on scaffolds provided.                 |
 | scaffold.fa.fill | A FASTA file of scaffolds.                                    |
+
+---
+
+###### Data: Initial small insert library genome assembly
+
+Received: 20160512
+
+Formats: TXT, FASTA, PDF, PNG, FASTQ
+
+Location: http://owl.fish.washington.edu/O_lurida_genome_assemblies_BGI/20160314/
+
+Files:
