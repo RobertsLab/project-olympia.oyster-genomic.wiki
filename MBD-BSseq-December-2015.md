@@ -60,7 +60,7 @@ Presumably adult oyster samples (also referred to as F1s) that she used for spaw
 - Read Type/Length: 50bp single-end, single index
 
 ##### Sample submission date(s):
-- 20151208
+- [20151208](http://onsnetwork.org/kubu4/2015/12/08/sample-submission-olympia-oyster-mbd-enriched-dna-to-zymoresearch/)
 
 ##### QC Report(s) and brief summaries:
 
