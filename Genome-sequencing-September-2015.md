@@ -84,7 +84,7 @@ Received: 20160314
 
 Formats: TXT, FASTA
 
-Location: http://owl.fish.washington.edu/O_lurida_genome_assemblies_BGI/20160512/
+Location: http://owl.fish.washington.edu/O_lurida_genome_assemblies_BGI/20160314/
 
 Files:
 
@@ -102,7 +102,7 @@ Received: 20160512
 
 Formats: TXT, FASTA, PDF, PNG, FASTQ
 
-Location: http://owl.fish.washington.edu/O_lurida_genome_assemblies_BGI/20160314/
+Location: http://owl.fish.washington.edu/O_lurida_genome_assemblies_BGI/20160512/
 
 Files:
 
