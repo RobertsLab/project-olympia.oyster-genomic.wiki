@@ -7,7 +7,8 @@
 - Sequencing & Assembly
 - 100x coverage
 - HiSeq4000
-- Library mate-pair insert sizes (bp): 300, 500, 800, 2000, 5000, 10000
+- Library paired-end insert sizes (bp): 300, 500, 800
+- Library mate-pair insert sizes (bp): 2000, 5000, 10000
 - Sequencing: PE150, PE50
 
 ##### Notebook(s):
