@@ -44,6 +44,8 @@
 
 - [20160512_F15FTSUSAT0327_genome_survey.pdf](http://owl.fish.washington.edu/O_lurida_genome_assemblies_BGI/20160512/20160512_F15FTSUSAT0327_genome_survey.pdf): Genome survey report of initial assembly of small insert libraries. Genome size is calculated to be ~1900Mb.
 
+- [20161129_BGI_project_summary_slides.pdf](https://github.com/RobertsLab/project-olympia.oyster-genomic/blob/master/docs/20161129_BGI_project_summary_slides.pdf): Project summary slides from meeting with Frank Hu of BGI.
+
 ##### Data receipt date(s), format(s), description, and storage location:
 ###### Data: FASTQ sequencing files
 
