@@ -72,6 +72,24 @@
 ##### QC Report(s) and brief summaries:
 - [20151223_SW01_LibraryQC-BS1512183.pdf](https://github.com/RobertsLab/project-olympia.oyster-genomic/blob/master/docs/20151223_SW01_LibraryQC-BS1512183.pdf)
 
+- [20151228_genewiz_indices.txt](https://github.com/RobertsLab/project-olympia.oyster-genomic/blob/master/docs/20151228_genewiz_indices.txt) - Correspondence from Genewiz:
+
+>Hi Sam,
+>
+The sequencing of your project BS1511196_R2 has completed. While demultiplexing your data only the 6bp – 6bp index reads were able to produce any data for all samples. The 5, 7 and 8 NT index reads produced very little reads. I’m attaching list that includes all the indices that were found in your samples for one of the lanes sequenced; for indices less than 8bp long extra bases were sequenced that aren’t part of the index. Thus, all indices attached will be in a 6-8 bp pattern. I tried looking through the sheet to search for the indices you gave us but they weren’t one of the top ones found. Please let me know if you are able to figure out what could have happened.
+>
+Also I noticed you had requested the entire undemultiplexed run folder so you may process it yourself. I can give you the first 4 lanes, however, the 5th lane was sequenced on the same flowcell as another project so I’m afraid I cannot give the entire folder to you. Instead I can only give you the demultiplexed fastq files.
+>
+>I’m looking forward to hearing back from you. Thank you  and have a nice day.
+>
+>Best regards,
+
+>Brian Sereni, MBS
+
+>Associate Bioinformatics Scientist
+
+>Next Generation Sequencing
+
 ##### Data receipt date(s), format(s), description, and storage location:
 
 Received: 20151231
