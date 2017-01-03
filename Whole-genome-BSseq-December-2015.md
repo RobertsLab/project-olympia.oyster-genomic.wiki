@@ -60,7 +60,7 @@ Same as above, but:
 - [20151222 - Bisulfite-treated, multiplexed library](http://onsnetwork.org/kubu4/2015/12/22/sample-submission-bs-seq-library-pool-to-genewiz/)
 
 ##### QC Report(s) and brief summaries:
-
+- [20160108_Project_BS1512183_White_Wasington_GENEWIZ-NGS-Data-Report.pdf](https://github.com/RobertsLab/project-olympia.oyster-genomic/blob/master/docs/20160108_Project_BS1512183_White_Wasington_GENEWIZ-NGS-Data-Report.pdf)
 
 ##### Data receipt date(s), format(s), description, and storage location:
 Received: 20160108
