@@ -90,6 +90,28 @@ Also I noticed you had requested the entire undemultiplexed run folder so you ma
 
 >Next Generation Sequencing
 
+- 20151228 - Genewiz correspondence:
+
+>Hi Sam,
+>
+>I contacted Illumina and they informed me how to remove the other lane from the last flowcell. So I was successfully able to upload all three flowcells to your FTP account under the folder “Project_BS1511196_R2.”. These three flowcells also include the demultiplexed fastq files under the folders named “Unaligned#/Project_UofWashington” separated by index read length. You still have all the files necessary to repeat the demultiplexing yourself. Below are the login credentials again for your convenience:
+>
+>Host name:
+>
+>User:
+>
+>Password:
+>
+>I’ve attached the data summary reports for the fastq files I demultiplexed that are present in the Unaligned folders. If you have any questions about your data please feel free to ask. Thank you and have a wonderful holiday!
+>
+>Best regards,
+>
+>Brian Sereni, MBS
+>
+>Associate Bioinformatics Scientist
+>
+>Next Generation Sequencing
+
 ##### Data receipt date(s), format(s), description, and storage location:
 
 Received: 20151231
