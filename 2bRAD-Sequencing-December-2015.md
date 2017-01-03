@@ -70,7 +70,7 @@
 - 20151210, KES_4
 
 ##### QC Report(s) and brief summaries:
-
+- [20151223_SW01_LibraryQC-BS1512183.pdf](https://github.com/RobertsLab/project-olympia.oyster-genomic/blob/master/docs/20151223_SW01_LibraryQC-BS1512183.pdf)
 
 ##### Data receipt date(s), format(s), description, and storage location:
 
