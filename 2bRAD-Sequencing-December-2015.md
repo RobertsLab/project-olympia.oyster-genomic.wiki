@@ -71,6 +71,9 @@
 
 ##### QC Report(s) and brief summaries:
 - [20151223_SW01_LibraryQC-BS1512183.pdf](https://github.com/RobertsLab/project-olympia.oyster-genomic/blob/master/docs/20151223_SW01_LibraryQC-BS1512183.pdf)
+- [20151204_Genewiz_LibraryQC-BS1511196_R2.pdf](https://github.com/RobertsLab/project-olympia.oyster-genomic/blob/master/docs/20151204_Genewiz_LibraryQC-BS1511196_R2.pdf)
+- [20151210_Genewiz_LibraryQC-SW4-BS1511196_R2.pdf](https://github.com/RobertsLab/project-olympia.oyster-genomic/blob/master/docs/20151210_Genewiz_LibraryQC-SW4-BS1511196_R2.pdf)
+- [20151211_Genewiz_LibraryQC-SW5-BS1511196_R2.pdf](https://github.com/RobertsLab/project-olympia.oyster-genomic/blob/master/docs/20151211_Genewiz_LibraryQC-SW5-BS1511196_R2.pdf)
 
 - [20151228_genewiz_indices.txt](https://github.com/RobertsLab/project-olympia.oyster-genomic/blob/master/docs/20151228_genewiz_indices.txt) - Correspondence from Genewiz:
 
