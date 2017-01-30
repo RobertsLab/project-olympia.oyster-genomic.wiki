@@ -80,6 +80,8 @@ Location: http://owl.fish.washington.edu/nightingales/O_lurida/20160223_gbs/
 
 Files:
 
+- Project Summary Files: [bgi_gbs_project_summary](https://github.com/RobertsLab/project-olympia.oyster-genomic/tree/master/docs/bgi_gbs_project_summary)
+
 Raw FASTQ Files
 
 Received: 20160422
