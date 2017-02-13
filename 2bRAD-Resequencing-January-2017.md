@@ -18,7 +18,8 @@
 
 
 ##### Library construction date(s) and personnel:
- - Katherine, at [Benchling site] (https://benchling.com/s/etr-t7AONnXRspHVmxtPBThr)
+ - Katherine, at [Benchling site] (https://benchling.com/s/etr-t7AONnXRspHVmxtPBThr)  
+
 --- 
 #### Sequencing Details
 ##### Sequencing:
