@@ -2,6 +2,8 @@
 
 * [2bRAD Sequencing December 2015](https://github.com/RobertsLab/project-olympia.oyster-genomic/wiki/2bRAD-Sequencing-December-2015)
 
+* [2bRAD Resequencing January 2017](https://github.com/RobertsLab/project-olympia.oyster-genomic/wiki/2bRAD-Resequencing-January-2017)
+
 #### Genotype-by-sequencing
 
 * [GBS November 2015](https://github.com/RobertsLab/project-olympia.oyster-genomic/wiki/Genotype-by-sequencing-November-2015)
