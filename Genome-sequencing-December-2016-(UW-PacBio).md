@@ -22,3 +22,4 @@
 
 
 #### QC Report(s) and brief summaries:
+- UW PacBio Sequencing Data Summary Report: [20170320_UW_PacBio_Sequencing_Report_White.S_UW.pdf](https://github.com/RobertsLab/project-olympia.oyster-genomic/blob/master/docs/20170320_UW_PacBio_Sequencing_Report_White.S_UW.pdf)
