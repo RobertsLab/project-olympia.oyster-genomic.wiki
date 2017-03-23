@@ -5,20 +5,20 @@
 ### Sequencing Details
 
 
-### Notebook(s):
+#### Notebook(s):
 - [Sam's Notebook](http://onsnetwork.org/kubu4/category/olympia-oyster-genome-sequencing/)
 
 
-### Sample(s): 
+#### Sample(s): 
 
 
-### Sample collection date(s) and personnel:
+#### Sample collection date(s) and personnel:
 
 
-### DNA extraction date(s), tissue(s), method(s), and personnel:
+#### DNA extraction date(s), tissue(s), method(s), and personnel:
 
 
-### Sample submission date(s):
+#### Sample submission date(s):
 
 
-### QC Report(s) and brief summaries:
+#### QC Report(s) and brief summaries:
