@@ -46,6 +46,8 @@
 
 - [20161129_BGI_project_summary_slides.pdf](https://github.com/RobertsLab/project-olympia.oyster-genomic/blob/master/docs/20161129_BGI_project_summary_slides.pdf): Project summary slides from meeting with Frank Hu of BGI.
 
+- 20161130 - We've opted to end the project with BGI. That leaves us with an incomplete genome assembly due to size/complexity issues.
+
 ##### Data receipt date(s), format(s), description, and storage location:
 ###### Data: FASTQ sequencing files
 
