@@ -27,7 +27,7 @@
 #### Data receipt date(s), format(s), description, and storage location:
 ###### Data: 
 
-Received: 20170323
+Received: [20170323](http://onsnetwork.org/kubu4/2017/03/23/data-management-olympia-oyster-pacbio-data-received/)
 
 Format: 
 
