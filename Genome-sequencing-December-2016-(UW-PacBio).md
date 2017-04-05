@@ -7,13 +7,13 @@
 
 #### Notebook(s):
 - [Sam's Notebook](http://onsnetwork.org/kubu4/category/olympia-oyster-genome-sequencing/)
-
+- [Steven's Notebook](http://onsnetwork.org/halfshell/2015/08/12/another-day-another-species/)
 
 #### Sample(s): 
-
+- Individual adult <em>Ostrea lurida</em>
 
 #### Sample collection date(s) and personnel:
-
+- [20150812: Steven Roberts, Brent Vadopalas](http://onsnetwork.org/halfshell/2015/08/12/another-day-another-species/)
 
 #### DNA extraction date(s), tissue(s), method(s), and personnel:
 
