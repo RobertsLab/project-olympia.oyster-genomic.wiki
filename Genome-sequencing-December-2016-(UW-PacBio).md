@@ -19,7 +19,7 @@
 
 
 #### Sample submission date(s):
-- 20161219
+- [20161219](http://onsnetwork.org/kubu4/2016/12/19/sample-submission-ostrea-lurida-gdna-for-pacbio-sequencing/)
 
 #### QC Report(s) and brief summaries:
 - UW PacBio Sequencing Data Summary Report: [20170320_UW_PacBio_Sequencing_Report_White.S_UW.pdf](https://github.com/RobertsLab/project-olympia.oyster-genomic/blob/master/docs/20170320_UW_PacBio_Sequencing_Report_White.S_UW.pdf)
