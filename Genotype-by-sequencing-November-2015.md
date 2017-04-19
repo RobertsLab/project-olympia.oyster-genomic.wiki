@@ -69,6 +69,34 @@ Library: Illumina libraries. QC via Bioanalyzer (Agilent) and qPCR (ABI).
 
         1HL1A - 1HL17A, 1HL19A - 1HL29A, 1HL31A, 1HL33A - 1HL35A
 
+
+* BGI demultiplexing was performed using [Reseqtools](https://github.com/BGI-shenzhen/Reseqtools) with this script: [split.sh](http://owl.fish.washington.edu/nightingales/O_lurida/20160223_gbs/split.sh)
+* Demultiplexing requires the following two files:
+
+    [```index.lst```](http://owl.fish.washington.edu/nightingales/O_lurida/20160223_gbs/index.lst) - A tab-delimited text file consisting of sample names and corresponding barcode. Needed for demultplexing using the ```split.sh``` script.
+
+    [```enzyme.txt```](http://owl.fish.washington.edu/nightingales/O_lurida/20160223_gbs/enzyme.txt) - A text file containing the restriction cut site for <em>Ape</em>KI. Formatted for use with the ```split.sh``` script.
+
+- Project Summary Files: [bgi_gbs_project_summary](https://github.com/RobertsLab/project-olympia.oyster-genomic/tree/master/docs/bgi_gbs_project_summary)
+
+    Here is a list of the key files contained in the Project Summary directory:
+
+    - ```Data.stat.xls```: Spreadsheet detailing number of reads generated, number of bases sequenced, GC percentage, Q20 percentage, and Q30 percentage for each individual.
+
+    - ```Genotype.xls```: Spreadsheet providing consensus sequences of genomic regions containing SNPs across individuals; effectively provides a genotype for each individual.
+
+    - ```SNP.readme_en.txt```: A readme file describing the columns in the ```SNP.stat.csv``` file.
+
+    - ```SNP.stat.xls```: Spreadsheet summarizing total number of SNPs identified in each individual, as well as breakdown of homozygous/heteroyzgous SNP composition in each individual.
+
+    - ```genotype.noref.readme_en.txt```: A readme file describing the columns in the ```Genotype.xls``` file.
+
+    - ```nj_tree.out.tre.png```: A low resolution PNG image of phylogenetic tree of all individual oysters, generated using the Neighbor-Joining method.
+
+    - ```nj_tree.out.tre.svg```: A scalable SVG of phylogenetic tree of all individual oysters, generated using the Neighbor-Joining method. Can be used to create higher resolution image (compared to the ```nj_tree.out.tre.png``` file) of the phylogenetic tree. The tree was generated using the software [TreeBeST](https://github.com/Ensembl/treebest) with the following parameters: ```nj -b 100 snp.fa```    
+    ````nj````: build neighbour-joining tree, SDI, rooting    
+    ```-b 100```: bootstrapping times
+
 ##### Data receipt date(s), format(s), description, and storage location:
 
 Received: 20160422
@@ -79,15 +107,10 @@ Format: FASTQ
 
 Notes: 
 * These are the raw FASTQ files. 
-* A tab-delimited text file that contains index sequences necessary for demultiplexing: [index.lst](http://owl.fish.washington.edu/nightingales/O_lurida/20160223_gbs/index.lst)
-* See below for de-multiplexed files provided by BGI.
-* BGI demultiplexing was performed using [Reseqtools](https://github.com/BGI-shenzhen/Reseqtools) with this script: [split.sh](http://owl.fish.washington.edu/nightingales/O_lurida/20160223_gbs/split.sh)
 
 Location: http://owl.fish.washington.edu/nightingales/O_lurida/20160223_gbs/
 
 Files:
-
-- Project Summary Files: [bgi_gbs_project_summary](https://github.com/RobertsLab/project-olympia.oyster-genomic/tree/master/docs/bgi_gbs_project_summary)
 
 Raw FASTQ Files
 
