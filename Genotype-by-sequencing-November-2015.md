@@ -1,6 +1,13 @@
 ### Progress of high-throughput genotype-by-sequencing (GBS), and analysis, of three distinct populations of Olympia oysters (<em>Ostrea lurida</em>) raised in Oyster Bay.
 
 ---
+### Manuscripts:    
+* PREPRINT: Genotoype-by-sequencing of three geographically distinct populations of Olympia oysters, <em>Ostrea lurida</em> (2017) White, S.J., Vadopalas, B., Silliman, K., Roberts S.B. <em>Scientific Data</em>    
+
+    Preprint (PDF): https://osf.io/cdj7m/     
+    ![status](https://img.shields.io/badge/pub--a--thon%20status-submitted-green.svg)
+
+---
 
 ##### Notebook(s):
 - [Sam's Notebook](http://onsnetwork.org/kubu4/category/olympia-oyster-reciprocal-transplant/genotype-by-sequencing-at-bgi/)
