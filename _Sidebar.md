@@ -12,7 +12,7 @@
 
 * [Genome sequencing September 2015](https://github.com/RobertsLab/project-olympia.oyster-genomic/wiki/Genome-sequencing-September-2015)
 
-* [Genome sequencing December 2015 (UW PacBio)](https://github.com/RobertsLab/project-olympia.oyster-genomic/wiki/Genome-sequencing-December-2016-(UW-PacBio))
+* [Genome sequencing December 2016 (UW PacBio)](https://github.com/RobertsLab/project-olympia.oyster-genomic/wiki/Genome-sequencing-December-2016-(UW-PacBio))
 
 
 #### Methylation Assessment
