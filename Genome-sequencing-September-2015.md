@@ -42,7 +42,7 @@
 
 - [20151215_F15FTSUSAT0327_QC_Report.pdf](https://github.com/RobertsLab/project-olympia.oyster-genomic/blob/master/20151215_F15FTSUSAT0327_QC_Report.pdf): DNA quality is OK. Cumulative quantity of DNA sent to BGI is sufficient to proceed with sequencing all library sizes.
 
-- [20160512_F15FTSUSAT0327_genome_survey.pdf](http://owl.fish.washington.edu/O_lurida_genome_assemblies_BGI/20160512/20160512_F15FTSUSAT0327_genome_survey.pdf): Genome survey report of initial assembly of small insert libraries. Genome size is calculated to be ~1900Mb.
+- [20160512_F15FTSUSAT0327_genome_survey.pdf](http://owl.fish.washington.edu/O_lurida_genome_assemblies_BGI/20160512/20160512_F15FTSUSAT0327_genome_survey.pdf): Genome survey report on assembly. Genome size is calculated to be ~1900Mb.
 
 - [20161129_BGI_project_summary_slides.pdf](https://github.com/RobertsLab/project-olympia.oyster-genomic/blob/master/docs/20161129_BGI_project_summary_slides.pdf): Project summary slides from meeting with Frank Hu of BGI.
 
@@ -101,7 +101,7 @@ Files:
 
 ---
 
-###### Data: Initial small insert library genome assembly
+###### Data: Genome assembly
 
 Received: 20160512
 
