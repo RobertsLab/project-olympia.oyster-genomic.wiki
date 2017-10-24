@@ -1,3 +1,6 @@
+#### Genome Assembly
+ * [Assemblies](https://github.com/RobertsLab/project-olympia.oyster-genomic/wiki/Genome-Assemblies)
+
 #### 2bRAD Sequencing
 
 * [2bRAD Sequencing December 2015](https://github.com/RobertsLab/project-olympia.oyster-genomic/wiki/2bRAD-Sequencing-December-2015)
