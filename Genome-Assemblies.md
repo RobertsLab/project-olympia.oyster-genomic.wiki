@@ -12,3 +12,11 @@
 | soap_bgi_01      | illumina        | [Ostrea_lurida.fa](http://owl.fish.washington.edu/O_lurida_genome_assemblies_BGI/20161201/cdts-hk.genomics.cn/Ostrea_lurida/Ostrea_lurida.fa)                                  | soap            | NA           | BGI      | 20161221 | NA                                                                                                         |
 | platanus_sb_02   | illumina        | [Oly_Platanus_Assembly_Kmer-22/Oly_Out__contig.fa](http://owl.fish.washington.edu/scaphapoda/Sean/Oly_Platanus_Assembly_Kmer-22/Oly_Out__contig.fa)                            | platanus        | NA           | sb       | 20170602 | https://genefish.wordpress.com/2017/06/02/oly-assembly-try-2-its-yuuuuuuge/                                |
 | platanus_sb_01   | illumina        | [Oly_Out__contig.fa](http://owl.fish.washington.edu/scaphapoda/Sean/Oly_Illumina_Platanus_Assembly/Oly_Out__contig.fa)                                                         | platanus        | NA           | sb       | 20170519 | https://genefish.wordpress.com/2017/05/19/seans-notebook-olympia-oyster-genome/                            |
+
+---
+
+#### Quast Comparison of Assemblies (20171114)
+
+See [Sam's Notebook](http://onsnetwork.org/kubu4/2017/11/14/assembly-comparison-oly-assemblies-using-quast/) for specifics.
+
+![alt text](http://owl.fish.washington.edu/Athaliana/20171114_quast_oly_assemblies.png)
