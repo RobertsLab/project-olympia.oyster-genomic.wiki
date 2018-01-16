@@ -15,8 +15,8 @@
 
 ---
 
-#### Quast Comparison of Assemblies (20171114)
+#### Quast Comparison of Assemblies (20180116)
 
-See [Sam's Notebook](http://onsnetwork.org/kubu4/2017/11/14/assembly-comparison-oly-assemblies-using-quast/) for specifics.
+See [Sam's Notebook]() for specifics.
 
-![alt text](http://owl.fish.washington.edu/Athaliana/20171114_quast_oly_assemblies.png)
+![alt text](http://owl.fish.washington.edu/Athaliana/20180116_quast_oly_assemblies.png)
