@@ -32,7 +32,26 @@
     - 50bp SE, dual-index
 
 ##### Sample submission date(s):
-- 
+- 20170125
+- From sequencing core: 
+As promised, we have completed our PCR test and ran the resulting sample through our QC chip, and we’ve confirmed that the second peak from your original sample QC was in fact due to over-PCR (please see attached), and that the fragments visible at ~300bp are actually your intended libraries of ~170bp in the form of PCR “bubbles”. Given the significant height of the over-PCR peak in the original profile, we would recommend using fewer PCR cycles during your amplification procedure in the future.
 
 ##### QC Report(s) and brief summaries:
 - [170126_Silliman_HS 20DNA.pdf](https://github.com/RobertsLab/project-olympia.oyster-genomic/blob/master/docs/170126_Silliman_HS%20DNA.pdf)
+
+##### Data receipt date, format, description, and storage location:
+Received: 20170310
+
+Total number of files: 57
+
+Format:  FASTQ
+
+Location: [owl/web/wetgenes/201703_2bRAD_RAW](https://128.95.149.83:5001/sharing/HyOJS6IfX)
+
+Files:
+Zipped file of .gz FASTQ files for entire lane: [FastQ-Ln1.zip](https://128.95.149.83:5001/sharing/97rhlRMjr)
+
+FASTQ files:
+Demultiplexing done by UChicago Genomics Core.
+[Demultiplexing stats](https://github.com/RobertsLab/project-olympia.oyster-genomic/blob/master/docs/170309_AHGHFGBCXY_CP-KS-2B5-Ln1_DemultiplexingSummary.xlsx)
+
