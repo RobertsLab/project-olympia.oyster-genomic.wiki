@@ -55,10 +55,27 @@ Location: http://owl.fish.washington.edu/nightingales/O_lurida/
 
 Files:
 | FILENAME | SAMPLE NAME | READS |
-| CP-1_S1_L004_R1_0343.fastq.gz | CA1B_14A | |
-| CP-1_S1_L004_R1_0348.fastq.gz | CA1B_14A | |
-| CP-2 | OR1A_1C | |
-| CP-3 | BC1A_9C | |
-| CP-4 | CA1A_6M | |
-| CP-4Spl | SN-20, SN-31, NF-23, NF-28 | |
-| 
+| CP-1_S1_L004_[R1,R2]_0343.fastq.gz | CA1B_14A | |
+| CP-1_S1_L004_[R1,R2]_0348.fastq.gz | CA1B_14A | |
+| CP-2_S2_L004_[R1,R2]_0343.fastq.gz | OR1A_1C | |
+| CP-2_S2_L004_[R1,R2]_0348.fastq.gz | OR1A_1C | |
+| CP-3_S3_L004_[R1,R2]_0343.fastq.gz | BC1A_9C | |
+| CP-3_S3_L004_[R1,R2]_0348.fastq.gz | BC1A_9C | |
+| CP-4_S4_L004_[R1,R2]_0343.fastq.gz | CA1A_6M | |
+| CP-4_S4_L004_[R1,R2]_0348.fastq.gz | CA1A_6M | |
+| CP-4Spl_S11_L004_[R1,R2]_0343.fastq.gz | SN-20,SN-31,NF-23,NF-28 | |
+| CP-4Spl_S11_L004_[R1,R2]_0348.fastq.gz | SN-20,SN-31,NF-23,NF-28 | |
+| CP-5_S5_L004_[R1,R2]_0343.fastq.gz | CA1A_6C | |
+| CP-5_S5_L004_[R1,R2]_0348.fastq.gz | CA1A_6C | | 
+| CP-6_S6_L004_[R1,R2]_0343.fastq.gz | CA1A_6A | |
+| CP-6_S6_L004_[R1,R2]_0348.fastq.gz | CA1A_6A | |
+| CP-15_S7_L004_[R1,R2]_0343.fastq.gz | OR1B_24C | |
+| CP-15_S7_L004_[R1,R2]_0348.fastq.gz | OR1B_24C | |
+| CP-16_S8_L004_[R1,R2]_0343.fastq.gz | BC1B_16C | |
+| CP-16_S8_L004_[R1,R2]_0348.fastq.gz | BC1B_16C | |
+| CP-17_S9_L004_[R1,R2]_0343.fastq.gz | CA1B_14M | |
+| CP-17_S9_L004_[R1,R2]_0348.fastq.gz | CA1B_14M | |
+| CP-18_S10_L004_[R1,R2]_0343.fastq.gz | CA1B_14C | |
+| CP-18_S10_L004_[R1,R2]_0348.fastq.gz | CA1B_14C | |
+
+
