@@ -55,6 +55,7 @@ Location: http://owl.fish.washington.edu/nightingales/O_lurida/
 
 Files:  
 | FILENAME | SAMPLE NAME | READS | 
+|-----|-----|-----| 
 | CP-1_S1_L004_[R1,R2]_0343.fastq.gz | CA1B_14A | 36,798,673 | 
 | CP-1_S1_L004_[R1,R2]_0348.fastq.gz | CA1B_14A |1 | 
 | CP-2_S2_L004_[R1,R2]_0343.fastq.gz | OR1A_1C | 26,618,821 | 
