@@ -55,27 +55,27 @@ Location: http://owl.fish.washington.edu/nightingales/O_lurida/
 
 Files:
 | FILENAME | SAMPLE NAME | READS |
-| CP-1_S1_L004_[R1,R2]_0343.fastq.gz | CA1B_14A |36,798,673 |
-| CP-1_S1_L004_[R1,R2]_0348.fastq.gz | CA1B_14A | |
-| CP-2_S2_L004_[R1,R2]_0343.fastq.gz | OR1A_1C |26,618,821 |
-| CP-2_S2_L004_[R1,R2]_0348.fastq.gz | OR1A_1C | |
+| CP-1_S1_L004_[R1,R2]_0343.fastq.gz | CA1B_14A | 36,798,673 |
+| CP-1_S1_L004_[R1,R2]_0348.fastq.gz | CA1B_14A |1 |
+| CP-2_S2_L004_[R1,R2]_0343.fastq.gz | OR1A_1C | 26,618,821 |
+| CP-2_S2_L004_[R1,R2]_0348.fastq.gz | OR1A_1C | 1|
 | CP-3_S3_L004_[R1,R2]_0343.fastq.gz | BC1A_9C | 30,673,541|
-| CP-3_S3_L004_[R1,R2]_0348.fastq.gz | BC1A_9C | |
+| CP-3_S3_L004_[R1,R2]_0348.fastq.gz | BC1A_9C | 1|
 | CP-4_S4_L004_[R1,R2]_0343.fastq.gz | CA1A_6M | 32,280,486|
-| CP-4_S4_L004_[R1,R2]_0348.fastq.gz | CA1A_6M | |
+| CP-4_S4_L004_[R1,R2]_0348.fastq.gz | CA1A_6M | 1|
 | CP-4Spl_S11_L004_[R1,R2]_0343.fastq.gz | SN-20,SN-31,NF-23,NF-28 | 29,622,165|
-| CP-4Spl_S11_L004_[R1,R2]_0348.fastq.gz | SN-20,SN-31,NF-23,NF-28 | |
+| CP-4Spl_S11_L004_[R1,R2]_0348.fastq.gz | SN-20,SN-31,NF-23,NF-28 |1 |
 | CP-5_S5_L004_[R1,R2]_0343.fastq.gz | CA1A_6C |28,482,251 |
-| CP-5_S5_L004_[R1,R2]_0348.fastq.gz | CA1A_6C | | 
+| CP-5_S5_L004_[R1,R2]_0348.fastq.gz | CA1A_6C | 1| 
 | CP-6_S6_L004_[R1,R2]_0343.fastq.gz | CA1A_6A |28,546,638 |
-| CP-6_S6_L004_[R1,R2]_0348.fastq.gz | CA1A_6A | |
+| CP-6_S6_L004_[R1,R2]_0348.fastq.gz | CA1A_6A |1 |
 | CP-15_S7_L004_[R1,R2]_0343.fastq.gz | OR1B_24C | 32,688,003|
-| CP-15_S7_L004_[R1,R2]_0348.fastq.gz | OR1B_24C | |
+| CP-15_S7_L004_[R1,R2]_0348.fastq.gz | OR1B_24C | 1|
 | CP-16_S8_L004_[R1,R2]_0343.fastq.gz | BC1B_16C | 32,186,608|
-| CP-16_S8_L004_[R1,R2]_0348.fastq.gz | BC1B_16C | |
+| CP-16_S8_L004_[R1,R2]_0348.fastq.gz | BC1B_16C | 1|
 | CP-17_S9_L004_[R1,R2]_0343.fastq.gz | CA1B_14M |34,099,923 |
-| CP-17_S9_L004_[R1,R2]_0348.fastq.gz | CA1B_14M | |
+| CP-17_S9_L004_[R1,R2]_0348.fastq.gz | CA1B_14M |1 |
 | CP-18_S10_L004_[R1,R2]_0343.fastq.gz | CA1B_14C |35,579,204 |
-| CP-18_S10_L004_[R1,R2]_0348.fastq.gz | CA1B_14C | |
+| CP-18_S10_L004_[R1,R2]_0348.fastq.gz | CA1B_14C | 1| 
 
 
