@@ -54,10 +54,6 @@ Format: FASTQ (Illumina HiSeq4000)
 Location: http://owl.fish.washington.edu/nightingales/O_lurida/
 
 Files:  
-| Filename                           	| Sample Name  	| Reads      	|
-|------------------------------------	|--------------	|------------	|
-| CP-1_S1_L004_[R1,R2]_0343.fastq.gz 	| CA1B_14A     	| 36,798,673 	|
-
 
 | Filename  | Sample Name  | Reads  |
 |-----------|--------------|--------| 
