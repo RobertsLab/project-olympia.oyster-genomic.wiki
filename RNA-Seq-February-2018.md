@@ -16,8 +16,8 @@
 ##### Samples: 
 - 14 individual adult <em>Ostrea lurida</em>
 - 10 from acidification stress experiment by K. Silliman
-* CA1A_6A (San Francisco, ambient pH, adductor muscle)
-* CA1A_6C (San Francisco, ambient pH, ctenidia)
+  * CA1A_6A (San Francisco, ambient pH, adductor muscle)
+  * CA1A_6C (San Francisco, ambient pH, ctenidia)
 * CA1A_6M (San Francisco, ambient pH, mantle)
 * BC1A_9C (Ladysmith Harbour, BC, ambient pH, ctenidia)
 * OR1A_1C (Coos Bay, OR, ambient pH, ctenidia)
