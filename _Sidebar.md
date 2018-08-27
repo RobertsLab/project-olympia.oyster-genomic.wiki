@@ -26,5 +26,5 @@
 
 #### RNA-Seq
 
-* [RNA-Seq January 2018]()
+* [RNA-Seq January 2018](https://github.com/RobertsLab/project-olympia.oyster-genomic/wiki/RNA-Seq-February-2018)
 
