@@ -10,6 +10,10 @@
 
 ##### Sample collection date(s), sample tissue(s), storage method, storage location, personnel:
 
+- [20131218, whole body, ,, Jake Heare](http://owl.fish.washington.edu/halfshell/bu-wikispaces/olyo/mainSpace/Fidalgo%20Sampling%2012-18-2013.html)
+
+- [20131219, whole body, ,, Jake Heare](http://owl.fish.washington.edu/halfshell/bu-wikispaces/olyo/mainSpace/Oyster%20Bay%20Sampling%2012-19-2013.html)
+
 
 ##### Sample(s):
 - ~~NF2_6~~ (_Lotterhos project - described elsewhere_)
