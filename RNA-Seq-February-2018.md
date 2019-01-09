@@ -80,4 +80,21 @@ Files:
 | CP-18_S10_L004_[R1,R2]_0343.fastq.gz | CA1B_14C |35,579,204 | 
 | CP-18_S10_L004_[R1,R2]_0348.fastq.gz | CA1B_14C | 28,795,458|
 
+## Transcriptome Assemblies
 
+### Trinity and OrthoFinder Assembly  
+
+Location: http://owl.fish.washington.edu/wetgenes/201811_RNASeq_AssemblyV1/
+
+Reads from each population (CA, OR, BC, WA) were assembled separately using Trinity v.2.8.4 (pooled across tissue types). The assemblies from CA,, OR, and BC were then compared using [OrthoFinder](https://github.com/davidemms/OrthoFinder) to generate Orthogroups across populations. Only Orthogroups found in all three populations were retained. All the transcripts found in these retained Orthogroups were combined into a [fasta file](http://owl.fish.washington.edu/wetgenes/201811_RNASeq_AssemblyV1/OL-orthoLongV1-CABCOR.fasta), and a [tab-separated file](http://owl.fish.washington.edu/wetgenes/201811_RNASeq_AssemblyV1/OL-orthoLongV1-CABCOR.trans_gene_map) lists the relationship between transcript and Orthogroup. Orthogroups can be considered distinct genes for analyses.
+
+Files:  
+
+| Filename  | Description  | Seq files included |
+|-----------|--------------| --------------- |
+| OL-orthoLongV1-CABCOR.fasta | Transcripts belonging to conserved Orthogroups across all 3 populations |  NA |
+| OL-orthoLongV1-CABCOR.trans_gene_map | tab-separated file with transcript name and Orthogroup | NA |
+| Oyster_gon_Trinity.fasta | Trinity assembly of gonad samples from Puget Sound | CP-4Spl_S11 |
+| Oyster_CA_Trinity.fasta | Trinity assembly of ctenidia, adductor, and mantle samples from San Francisco, CA |  CP-1_S1, CP-4_S4, CP-5_S5, CP-6_S6, CP-17_S9, CP-18_S10 | 
+| Oyster_BC_Trinity.fasta | Trinity assembly of gonad samples from Ladysmith Harbor, BC | CP-3_S3, CP-16_S8 |
+| Oyster_OR_Trinity.fasta | Trinity assembly of gonad samples from Coos Bay, OR | CP-2_S2, CP-15_S7  |
