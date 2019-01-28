@@ -37,7 +37,7 @@
 
 ##### DNA extraction date(s), tissue(s), method(s), and personnel:
 - [20171111, mantle/ctenidia/adductor, PureLink RNA Mini Kit w/ Trizol , Katherine](https://benchling.com/s/prt-mv0aflcDS9mvzpCpprHA)
-- need to find Sam's gonad extraction link
+- [20170720, gonad,  PAXgene Tissue RNA Kit, Sam](https://robertslab.github.io/sams-notebook/2017/07/20/rna-isolation-olympia-oyster-gonad-tissue-in-paraffin-histology-blocks-2.html)
 
 ##### Sample submission date(s):
 - 20171207
